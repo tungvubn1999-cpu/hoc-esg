@@ -1,0 +1,81 @@
+{
+  "topic_title": "Tác động nào nghiêm trọng hơn?",
+  "pillar": "Frameworks",
+  "difficulty": "Trung cấp",
+  "estimated_time_minutes": 8,
+  "key_takeaways": [
+    "Mức độ nghiêm trọng của tác động tiêu cực gồm 3 yếu tố: quy mô tổn hại (scale), phạm vi (scope) và khả năng khắc phục (irremediable character).",
+    "Tác động tiêu cực thực tế được đánh giá theo mức độ nghiêm trọng. Tác động tiêu cực tiềm ẩn xét thêm khả năng xảy ra.",
+    "Tác động tích cực không bù trừ được cho tác động tiêu cực, nên hai nhóm cần được ưu tiên riêng."
+  ],
+  "detailed_content": "Bước 3 của GRI 3 trả lời câu hỏi: trong nhiều tác động, đâu là tác động đáng kể nhất?\n\nBA YẾU TỐ CỦA MỨC ĐỘ NGHIÊM TRỌNG\n\n- Quy mô tổn hại (Scale): tổn hại nặng đến mức nào?\n- Phạm vi (Scope): lan rộng đến đâu, ví dụ bao nhiêu người bị ảnh hưởng?\n- Khả năng khắc phục (Irremediable character): khó bù đắp hoặc khôi phục đến mức nào?\n\nChỉ một trong ba yếu tố cũng có thể khiến tác động trở nên nghiêm trọng. Một tai nạn chết người ảnh hưởng đến ít người, nhưng tổn hại rất nặng và không thể đảo ngược.\n\nLưu ý: \"scope\" ở đây là độ lan rộng của tác động, không liên quan đến Phạm vi 1, 2, 3 của phát thải khí nhà kính.\n\nCÁCH XÉT THEO TỪNG LOẠI TÁC ĐỘNG\n\n- Tiêu cực, thực tế: mức độ nghiêm trọng.\n- Tiêu cực, tiềm ẩn: mức độ nghiêm trọng và khả năng xảy ra.\n- Tích cực, thực tế: quy mô lợi ích và phạm vi.\n- Tích cực, tiềm ẩn: quy mô lợi ích, phạm vi và khả năng xảy ra.\n\nNGOẠI LỆ QUAN TRỌNG: QUYỀN CON NGƯỜI\n\nVới tác động tiêu cực tiềm ẩn đến quyền con người, mức độ nghiêm trọng được đặt trước khả năng xảy ra. Nguy cơ gây chết người vẫn phải được ưu tiên dù xác suất thấp.\n\nBA BẪY THƯỜNG GẶP\n\n1. So phát thải của mình với toàn cầu rồi kết luận là không đáng kể. GRI 3 khuyên không làm vậy, vì kết luận dễ gây hiểu lầm. Hãy so với các tác động khác của chính tổ chức.\n2. Lấy tốt bù xấu. Một dự án điện tái tạo giúp giảm phát thải, nhưng không vì thế mà bỏ qua việc di dời người dân khi chưa có sự đồng thuận.\n3. Bỏ qua bối cảnh. Cùng một lượng nước khai thác, tác động ở vùng khan hiếm nước nặng hơn ở vùng dồi dào nước.\n\nVÍ DỤ MINH HỌA (doanh nghiệp giả định)\n\nNhà máy M so sánh hai tác động tiềm ẩn:\n- Tiếng ồn làm phiền khu dân cư: khả năng xảy ra cao, tổn hại nhẹ, khắc phục được bằng tường cách âm.\n- Nổ bồn khí: khả năng xảy ra thấp, có thể gây chết người, không thể khắc phục.\n\nNếu chỉ nhìn xác suất, tiếng ồn sẽ đứng trước. Nhưng nguy cơ nổ liên quan đến quyền được sống, nên mức độ nghiêm trọng được đặt trước và nguy cơ này được xếp ưu tiên cao hơn.",
+  "official_sources": [
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 3: Material Topics 2021, mục 1, bước 3",
+      "reference_note": "Quy định cách xét mức độ đáng kể của tác động tiêu cực và tích cực, 3 yếu tố của mức độ nghiêm trọng và nguyên tắc ưu tiên với quyền con người."
+    },
+    {
+      "organization": "OECD",
+      "document_name": "OECD Due Diligence Guidance for Responsible Business Conduct (2018)",
+      "reference_note": "Được GRI dẫn là một nguồn của định nghĩa mức độ nghiêm trọng, gồm quy mô tổn hại, phạm vi và khả năng khắc phục."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "3 yếu tố của mức độ nghiêm trọng (Severity)",
+      "back": "Quy mô tổn hại (scale), phạm vi (scope) và khả năng khắc phục (irremediable character)."
+    },
+    {
+      "front": "Đánh giá tác động tiêu cực tiềm ẩn dựa vào gì?",
+      "back": "Mức độ nghiêm trọng và khả năng xảy ra. Với quyền con người, mức độ nghiêm trọng được đặt trước."
+    },
+    {
+      "front": "Đánh giá tác động tích cực thực tế dựa vào gì?",
+      "back": "Quy mô lợi ích và phạm vi của tác động."
+    },
+    {
+      "front": "Tác động tích cực có bù trừ được tác động tiêu cực không?",
+      "back": "Không. Tổ chức nên ưu tiên tác động tiêu cực và tích cực riêng biệt."
+    },
+    {
+      "front": "Vì sao không nên so phát thải của tổ chức với phát thải toàn cầu?",
+      "back": "Vì có thể dẫn đến kết luận sai lệch rằng phát thải của tổ chức không đáng kể. Nên so với các tác động khác của chính tổ chức."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Một công ty viết: \"Phát thải của chúng tôi chỉ chiếm 0,001% toàn cầu nên biến đổi khí hậu không phải chủ đề trọng yếu.\" Vấn đề của lập luận này là gì?",
+      "options": [
+        "Con số phải có ít nhất 5 chữ số thập phân",
+        "Phát thải luôn là chủ đề trọng yếu của mọi công ty",
+        "Phải so với phát thải của Việt Nam thay vì toàn cầu",
+        "Phải so với các tác động khác của chính công ty, không so với tổng phát thải toàn cầu"
+      ],
+      "correct_answer": "Phải so với các tác động khác của chính công ty, không so với tổng phát thải toàn cầu",
+      "explanation": "GRI 3, bước 3 nêu rõ không nên đánh giá mức độ đáng kể của phát thải bằng cách so với phát thải toàn cầu. Mỗi tổ chức vẫn phải tự đánh giá, không có chủ đề nào mặc định trọng yếu với tất cả."
+    },
+    {
+      "question": "Một mỏ đá có hai nguy cơ: bụi làm bẩn mặt đường (rất dễ xảy ra, dễ dọn) và sạt lở gây chết người (ít xảy ra). Theo GRI 3, nguy cơ nào nên được ưu tiên?",
+      "options": [
+        "Sạt lở, vì mức độ nghiêm trọng với quyền con người được đặt trước khả năng xảy ra",
+        "Bụi, vì dễ xảy ra hơn",
+        "Hai nguy cơ luôn ngang nhau",
+        "Nguy cơ nào rẻ hơn để xử lý"
+      ],
+      "correct_answer": "Sạt lở, vì mức độ nghiêm trọng với quyền con người được đặt trước khả năng xảy ra",
+      "explanation": "Nguy cơ chết người liên quan đến quyền con người. Với loại tác động tiềm ẩn này, GRI 3 đặt mức độ nghiêm trọng lên trước khả năng xảy ra."
+    },
+    {
+      "question": "Dự án điện gió mang điện sạch cho vùng sâu nhưng khiến một cộng đồng bản địa phải rời đất mà không có sự đồng thuận. Cách nhìn nào đúng theo GRI 3?",
+      "options": [
+        "Lợi ích khí hậu lớn hơn nên không cần nêu việc di dời",
+        "Việc di dời phải được xử lý và khắc phục, không thể bù bằng lợi ích khí hậu",
+        "Cộng hai tác động lại để ra một điểm chung",
+        "Chỉ báo cáo việc di dời nếu dự án thua lỗ"
+      ],
+      "correct_answer": "Việc di dời phải được xử lý và khắc phục, không thể bù bằng lợi ích khí hậu",
+      "explanation": "GRI 3 dùng một ví dụ tương tự về dự án năng lượng tái tạo để nêu nguyên tắc: tác động tiêu cực không thể được bù trừ bằng tác động tích cực."
+    }
+  ]
+}

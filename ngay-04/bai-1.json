@@ -1,0 +1,81 @@
+{
+  "topic_title": "4 bước tìm chủ đề trọng yếu",
+  "pillar": "Frameworks",
+  "difficulty": "Trung cấp",
+  "estimated_time_minutes": 8,
+  "key_takeaways": [
+    "GRI 3 hướng dẫn 4 bước: hiểu bối cảnh, nhận diện tác động, đánh giá mức độ đáng kể, ưu tiên tác động để báo cáo.",
+    "Ba bước đầu là việc làm thường xuyên, độc lập với mùa báo cáo. Bước 4 mới chọn chủ đề trọng yếu để báo cáo.",
+    "Mức độ đáng kể của tác động là tiêu chí duy nhất. Khó báo cáo hoặc chưa quản lý không phải là lý do để loại một chủ đề."
+  ],
+  "detailed_content": "Báo cáo tuân thủ GRI bắt buộc phải xác định chủ đề trọng yếu. GRI 3 đưa ra 4 bước để làm việc đó. Bản thân 4 bước là hướng dẫn nên làm theo, không phải yêu cầu bắt buộc.\n\nBƯỚC 1: HIỂU BỐI CẢNH\n\nLập bức tranh tổng quan về hoạt động, quan hệ kinh doanh, bối cảnh phát triển bền vững và các bên liên quan. Cần xem cả công ty con, liên doanh và các đơn vị trong chuỗi giá trị, không dừng ở nhà cung cấp cấp một.\n\nBƯỚC 2: NHẬN DIỆN TÁC ĐỘNG THỰC TẾ VÀ TIỀM ẨN\n\nNguồn thông tin gồm đánh giá tác động, thanh tra an toàn, cơ chế khiếu nại, báo chí, tham vấn bên liên quan và chuyên gia. Nếu nguồn lực hạn chế, tổ chức nên nhận diện tác động tiêu cực trước, rồi mới đến tác động tích cực.\n\nBƯỚC 3: ĐÁNH GIÁ MỨC ĐỘ ĐÁNG KỂ\n\nPhân tích định lượng và định tính để so sánh các tác động của tổ chức với nhau. Bài tiếp theo sẽ đi sâu vào bước này.\n\nBƯỚC 4: ƯU TIÊN ĐỂ BÁO CÁO\n\n- Nhóm các tác động thành chủ đề và xếp từ đáng kể nhất đến ít đáng kể nhất.\n- Đặt ngưỡng để chọn chủ đề báo cáo và ghi lại ngưỡng đó. Tổ chức tự quyết định vị trí của ngưỡng.\n- Đối chiếu với Tiêu chuẩn Ngành phù hợp, và kiểm tra lại với chuyên gia, người sử dụng thông tin.\n- Cơ quan quản trị cao nhất nên xem xét và phê duyệt danh sách.\n\nVÍ DỤ MINH HỌA (doanh nghiệp giả định)\n\nCông ty cà phê L tìm hiểu chuỗi từ nông hộ đến xuất khẩu (bước 1). Công ty ghi nhận nước ngầm suy giảm, nông dân tiếp xúc thuốc bảo vệ thực vật và thu nhập của nông hộ tăng (bước 2). Công ty tham vấn nông dân và chuyên gia thủy lợi để đánh giá (bước 3), rồi chọn \"nước\" và \"sức khỏe của nông dân\" là hai chủ đề tiêu cực hàng đầu (bước 4). Tác động tích cực về thu nhập được xếp hạng riêng.\n\nHAI LỖI THƯỜNG GẶP\n\n- Chỉ gửi khảo sát hỏi \"bạn quan tâm chủ đề nào\" rồi lấy điểm cao nhất. Ý kiến bên liên quan là đầu vào quan trọng, nhưng tiêu chí quyết định là mức độ đáng kể của tác động.\n- Làm một lần rồi dùng mãi. Tổ chức nên xem xét lại chủ đề trọng yếu trong mỗi kỳ báo cáo.",
+  "official_sources": [
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 3: Material Topics 2021, mục 1 (Guidance to determine material topics)",
+      "reference_note": "Mô tả 4 bước xác định chủ đề trọng yếu, việc xem xét lại mỗi kỳ, lưu hồ sơ và phê duyệt. Mức độ đáng kể của tác động là tiêu chí duy nhất."
+    },
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 1: Foundation 2021, Yêu cầu 3",
+      "reference_note": "Bắt buộc tổ chức báo cáo tuân thủ GRI xác định chủ đề trọng yếu và xem xét từng chủ đề trong Tiêu chuẩn Ngành phù hợp."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "4 bước xác định chủ đề trọng yếu theo GRI 3",
+      "back": "1. Hiểu bối cảnh của tổ chức. 2. Nhận diện tác động thực tế và tiềm ẩn. 3. Đánh giá mức độ đáng kể. 4. Ưu tiên các tác động đáng kể nhất để báo cáo."
+    },
+    {
+      "front": "Bước nào diễn ra thường xuyên, độc lập với quy trình báo cáo?",
+      "back": "Bước 1, 2 và 3. Kết quả của chúng là đầu vào cho bước 4."
+    },
+    {
+      "front": "Tiêu chí duy nhất để quyết định một chủ đề có trọng yếu hay không",
+      "back": "Mức độ đáng kể của tác động."
+    },
+    {
+      "front": "Nếu nguồn lực hạn chế, nên nhận diện tác động nào trước?",
+      "back": "Tác động tiêu cực, trước khi nhận diện tác động tích cực."
+    },
+    {
+      "front": "Ai nên phê duyệt danh sách chủ đề trọng yếu?",
+      "back": "Cơ quan quản trị cao nhất. Nếu không có, một hoặc một nhóm lãnh đạo điều hành cấp cao."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Nhóm ESG muốn loại \"lao động trong chuỗi cung ứng\" khỏi danh sách, dù tác động rất đáng kể, vì công ty chưa có chương trình quản lý. Theo GRI 3, điều này có đúng không?",
+      "options": [
+        "Đúng, vì chưa quản lý thì không có gì để báo cáo",
+        "Đúng, nếu công ty hứa sẽ báo cáo sau 5 năm",
+        "Không, chủ đề vẫn trọng yếu và công ty có thể nêu lý do chưa quản lý hoặc kế hoạch",
+        "Không, trừ khi nhà cung cấp phản đối"
+      ],
+      "correct_answer": "Không, chủ đề vẫn trọng yếu và công ty có thể nêu lý do chưa quản lý hoặc kế hoạch",
+      "explanation": "GRI 3, bước 4: không được dùng việc khó báo cáo hoặc chưa quản lý làm tiêu chí loại chủ đề. Công ty có thể đáp ứng công bố 3-3 bằng cách giải thích lý do hoặc nêu kế hoạch."
+    },
+    {
+      "question": "Công ty gửi khảo sát trực tuyến cho khách hàng và chọn 5 chủ đề có nhiều phiếu nhất làm chủ đề trọng yếu. Điểm yếu chính của cách làm này là gì?",
+      "options": [
+        "Khảo sát phải làm trên giấy",
+        "Mức độ quan tâm của khách hàng không thay thế được việc đánh giá mức độ đáng kể của tác động",
+        "GRI cấm tham vấn khách hàng",
+        "GRI yêu cầu đúng 10 chủ đề"
+      ],
+      "correct_answer": "Mức độ quan tâm của khách hàng không thay thế được việc đánh giá mức độ đáng kể của tác động",
+      "explanation": "Theo GRI 3, mức độ đáng kể của tác động là tiêu chí duy nhất. Tham vấn giúp nhận diện và đánh giá tác động, và cần có cả những nhóm bị ảnh hưởng, không chỉ khách hàng."
+    },
+    {
+      "question": "Năm ngoái công ty đã xác định chủ đề trọng yếu. Năm nay công ty mở thêm mảng khai thác cát. Nên làm gì?",
+      "options": [
+        "Xem xét lại chủ đề trọng yếu vì hoạt động mới có thể làm thay đổi tác động",
+        "Giữ nguyên danh sách để dễ so sánh",
+        "Chờ đủ 5 năm mới xem lại",
+        "Chỉ cập nhật khi cơ quan nhà nước yêu cầu"
+      ],
+      "correct_answer": "Xem xét lại chủ đề trọng yếu vì hoạt động mới có thể làm thay đổi tác động",
+      "explanation": "GRI 3 khuyến nghị xem xét lại chủ đề trọng yếu trong mỗi kỳ báo cáo. Thay đổi so với kỳ trước phải được nêu theo công bố 3-2-b."
+    }
+  ]
+}

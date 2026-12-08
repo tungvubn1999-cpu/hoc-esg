@@ -1,0 +1,81 @@
+{
+  "topic_title": "Thực hành: chọn chủ đề cho một nhà máy dệt",
+  "pillar": "Frameworks",
+  "difficulty": "Nâng cao",
+  "estimated_time_minutes": 8,
+  "key_takeaways": [
+    "Hãy mô tả tác động cụ thể trước, rồi mới nhóm thành chủ đề.",
+    "Thang điểm chỉ là công cụ hỗ trợ. GRI không quy định công thức chấm điểm hay số lượng chủ đề.",
+    "Ngưỡng, giả định và các nhận định chủ quan cần được ghi lại để giải thích và kiểm chứng."
+  ],
+  "detailed_content": "Toàn bộ doanh nghiệp, số liệu và điểm số trong bài này là giả định để luyện tập.\n\nBỐI CẢNH (BƯỚC 1)\n\nCông ty dệt nhuộm P có 1.200 người lao động, dùng lò hơi đốt than, lấy nước từ một con sông. Hạ lưu có làng nuôi cá. Công ty mua sợi từ nhiều nhà cung cấp. Ngành dệt may chưa có Tiêu chuẩn Ngành GRI có hiệu lực, nên công ty xem thêm hướng dẫn thẩm định của OECD cho ngành may mặc và da giày.\n\nTÁC ĐỘNG TIÊU CỰC (BƯỚC 2)\n\nA. Nước thải nhuộm làm giảm chất lượng nước sông: thực tế.\nB. Khí nhà kính từ lò hơi than: thực tế.\nC. Nguy cơ cháy nổ gây thương vong: tiềm ẩn.\nD. Nguy cơ lao động cưỡng bức ở nhà cung cấp sợi: tiềm ẩn.\nE. Rác thải văn phòng: thực tế.\n\nCHẤM ĐIỂM (BƯỚC 3)\n\nCông ty tự chọn thang 1 đến 5 cho quy mô tổn hại, phạm vi và mức khó khắc phục, rồi lấy điểm cao nhất làm mức độ nghiêm trọng. Lý do: theo GRI 3, chỉ một yếu tố cũng có thể khiến tác động trở nên nghiêm trọng.\n\n- A: 4, 4, 3. Mức độ nghiêm trọng 4.\n- B: 3, 4, 4. Mức độ nghiêm trọng 4.\n- C: 5, 3, 5. Mức độ nghiêm trọng 5, khả năng xảy ra thấp.\n- D: 5, 3, 4. Mức độ nghiêm trọng 5, khả năng xảy ra trung bình.\n- E: 1, 1, 1. Mức độ nghiêm trọng 1.\n\nC và D liên quan đến quyền con người, nên mức độ nghiêm trọng được đặt trước khả năng xảy ra. Công ty không hạ bậc C dù khả năng xảy ra thấp.\n\nƯU TIÊN (BƯỚC 4)\n\nCông ty đặt ngưỡng từ 4 trở lên và ghi lại lý do. Bốn chủ đề trọng yếu là:\n1. An toàn và sức khỏe nghề nghiệp (từ C).\n2. Lao động cưỡng bức trong chuỗi cung ứng (từ D).\n3. Nước và nước thải (từ A).\n4. Biến đổi khí hậu (từ B).\n\nRác thải văn phòng không được chọn để báo cáo, nhưng công ty vẫn phải xử lý rác theo pháp luật. Tác động tích cực, như tạo việc làm, được đánh giá ở một danh sách riêng.\n\nKIỂM TRA LẠI\n\nCông ty hỏi ý kiến làng nuôi cá, đại diện công đoàn và một chuyên gia môi trường. Dân làng cho biết cá chết nhiều hơn vào mùa khô. Công ty bổ sung bối cảnh này, rồi trình hội đồng quản trị phê duyệt.\n\nĐẾN LƯỢT BẠN\n\nChọn một doanh nghiệp bạn biết. Viết 5 tác động theo mẫu: \"Hoạt động X gây ra hoặc có thể gây ra ảnh hưởng Y cho nhóm Z\". Sau đó thử xếp hạng và tự hỏi: ai cần được tham vấn mà mình chưa nghĩ tới?",
+  "official_sources": [
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 3: Material Topics 2021, mục 1, bước 1 đến bước 4",
+      "reference_note": "Cơ sở cho quy trình trong bài. GRI 3 để tổ chức tự đặt ngưỡng và khuyến nghị ghi lại ngưỡng đó. Thang điểm trong bài là minh họa, không phải của GRI."
+    },
+    {
+      "organization": "OECD",
+      "document_name": "OECD Due Diligence Guidance for Responsible Supply Chains in the Garment and Footwear Sector",
+      "reference_note": "Hướng dẫn thẩm định chuỗi cung ứng ngành may mặc và da giày. GRI 3 gợi ý dùng hướng dẫn theo ngành của OECD để tìm các tác động thường gặp."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Mẫu câu để mô tả một tác động",
+      "back": "Hoạt động X gây ra hoặc có thể gây ra ảnh hưởng Y cho nhóm Z. Đây là mẫu luyện tập, không phải mẫu của GRI."
+    },
+    {
+      "front": "GRI có quy định thang điểm đánh giá trọng yếu không?",
+      "back": "Không. Tổ chức tự chọn cách đánh giá, và nên làm có hệ thống, có ghi chép, lặp lại được và nhất quán."
+    },
+    {
+      "front": "Ngưỡng trọng yếu do ai đặt?",
+      "back": "Do tổ chức tự đặt và nên ghi lại. Cần kiểm tra lại với chuyên gia và người sử dụng thông tin."
+    },
+    {
+      "front": "Tác động tiêu cực không được chọn để báo cáo thì có bỏ qua được không?",
+      "back": "Không. Tổ chức vẫn có thể có trách nhiệm xử lý theo pháp luật hoặc các văn kiện liên chính phủ."
+    },
+    {
+      "front": "Vì sao nhóm tác động thành chủ đề?",
+      "back": "Để báo cáo mạch lạc về nhiều tác động liên quan đến cùng một vấn đề, ví dụ nước và nước thải."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Trong ví dụ công ty P, trưởng phòng đề nghị lấy trung bình cộng ba yếu tố nhân với xác suất, khiến nguy cơ cháy nổ gây thương vong rơi khỏi danh sách. Vấn đề là gì?",
+      "options": [
+        "GRI cấm dùng phép nhân",
+        "Điểm phải do kiểm toán viên chấm",
+        "Cháy nổ không phải là tác động theo GRI",
+        "Cách tính để xác suất thấp lấn át mức độ nghiêm trọng của tác động đến quyền con người"
+      ],
+      "correct_answer": "Cách tính để xác suất thấp lấn át mức độ nghiêm trọng của tác động đến quyền con người",
+      "explanation": "Theo GRI 3, với tác động tiêu cực tiềm ẩn đến quyền con người, mức độ nghiêm trọng được đặt trước khả năng xảy ra. Công thức nào làm mất nguyên tắc này cần được sửa."
+    },
+    {
+      "question": "Công ty P muốn trừ bớt điểm của nước thải vì công ty tạo 1.200 việc làm. Cách xử lý nào đúng?",
+      "options": [
+        "Trừ điểm theo tỷ lệ số việc làm",
+        "Đánh giá việc làm như tác động tích cực ở danh sách riêng, giữ nguyên điểm nước thải",
+        "Bỏ cả hai khỏi báo cáo",
+        "Chỉ báo cáo tác động tích cực"
+      ],
+      "correct_answer": "Đánh giá việc làm như tác động tích cực ở danh sách riêng, giữ nguyên điểm nước thải",
+      "explanation": "GRI 3 nêu tác động tiêu cực không thể được bù trừ bằng tác động tích cực, nên cần ưu tiên hai nhóm riêng biệt."
+    },
+    {
+      "question": "Công ty P nên tham vấn ai để hiểu rõ nhất tác động của nước thải lên người bị ảnh hưởng?",
+      "options": [
+        "Làng nuôi cá ở hạ lưu, hoặc đại diện đáng tin cậy của họ",
+        "Chỉ các cổ đông lớn",
+        "Chỉ công ty quảng cáo",
+        "Chỉ khách hàng nước ngoài"
+      ],
+      "correct_answer": "Làng nuôi cá ở hạ lưu, hoặc đại diện đáng tin cậy của họ",
+      "explanation": "GRI 3, Box 2 khuyến nghị ưu tiên gắn kết với những bên liên quan bị ảnh hưởng nghiêm trọng nhất. Có thể làm việc với đại diện đáng tin cậy nếu không tham vấn trực tiếp được."
+    }
+  ]
+}

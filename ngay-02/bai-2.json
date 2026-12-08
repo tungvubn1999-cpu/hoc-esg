@@ -1,0 +1,81 @@
+{
+  "topic_title": "Thiếu dữ liệu: bỏ qua thế nào cho đúng?",
+  "pillar": "Frameworks",
+  "difficulty": "Trung cấp",
+  "estimated_time_minutes": 8,
+  "key_takeaways": [
+    "Mỗi lý do bỏ qua phải đi kèm phần giải thích theo quy định và được ghi trong bảng chỉ mục nội dung GRI.",
+    "Chưa có chính sách hay ủy ban không phải là \"không áp dụng\": tổ chức chỉ cần báo cáo rằng hạng mục đó chưa tồn tại.",
+    "Lý do bảo mật và thiếu thông tin chỉ nên dùng trong trường hợp ngoại lệ, vì lạm dụng sẽ làm giảm độ tin cậy của báo cáo."
+  ],
+  "detailed_content": "Ngày 1 đã giới thiệu 4 lý do bỏ qua. Bài này giúp bạn chọn đúng lý do trong từng tình huống.\n\nBỐN LÝ DO VÀ PHẦN GIẢI THÍCH BẮT BUỘC\n\n1. Không áp dụng (Not applicable): giải thích vì sao công bố hoặc yêu cầu không áp dụng. Ví dụ của GRI: yêu cầu về cổ đông kiểm soát không áp dụng cho một quỹ không có cổ đông.\n\n2. Pháp luật cấm (Legal prohibitions): mô tả quy định cấm cụ thể. Dùng khi luật cấm thu thập hoặc cấm công khai thông tin.\n\n3. Ràng buộc bảo mật (Confidentiality constraints): mô tả ràng buộc cụ thể. Dùng khi luật không cấm, nhưng tổ chức coi thông tin là bảo mật và không thể công khai.\n\n4. Thông tin không có sẵn hoặc chưa đầy đủ (Information unavailable / incomplete): nêu phần nào còn thiếu, lý do thiếu, các bước đang làm và thời gian dự kiến để có thông tin.\n\nTÌNH HUỐNG DỄ NHẦM NHẤT\n\nCông ty chưa có chính sách tôn trọng quyền con người. Nhiều người sẽ ghi \"không áp dụng\", nhưng như vậy là sai. Kỳ vọng này áp dụng cho mọi tổ chức. Cách đúng là báo cáo rằng chính sách chưa tồn tại. Công ty có thể nêu lý do hoặc kế hoạch xây dựng. Khi làm vậy, công ty đã đáp ứng yêu cầu và không cần dùng lý do bỏ qua.\n\nBA CÂU HỎI ĐỂ CHỌN NHANH\n\n- Hạng mục có áp dụng cho tổ chức không? Nếu không, dùng \"không áp dụng\".\n- Hạng mục áp dụng nhưng chưa tồn tại? Báo cáo là chưa có.\n- Hạng mục tồn tại nhưng không nêu được thông tin? Chọn giữa pháp luật cấm, bảo mật, hoặc thiếu thông tin.\n\nNHỚ GIỚI HẠN\n\nKhông được bỏ qua các công bố 2-1 đến 2-5, 3-1 và 3-2. Tổ chức cũng không được tự đặt ra lý do khác, chẳng hạn \"tốn chi phí\".\n\nVÍ DỤ MINH HỌA (doanh nghiệp giả định)\n\nTập đoàn F có 5 nhà máy nhưng chỉ đo được nước thải ở 4 nhà máy. F công bố số liệu của 4 nhà máy và ghi trong bảng chỉ mục: thông tin chưa đầy đủ; thiếu nhà máy tại tỉnh X vì chưa lắp thiết bị đo; thiết bị sẽ được lắp trong quý 2 và số liệu đủ từ kỳ báo cáo sau.",
+  "official_sources": [
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 1: Foundation 2021, Yêu cầu 6 và Bảng 1",
+      "reference_note": "Quy định 4 lý do bỏ qua, phần giải thích bắt buộc, các công bố không được bỏ qua, và lưu ý chỉ dùng lý do bảo mật hoặc thiếu thông tin trong trường hợp ngoại lệ."
+    },
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 1: Foundation 2021, mục 1.4",
+      "reference_note": "Nếu một hạng mục như ủy ban, chính sách hoặc quy trình không tồn tại, tổ chức có thể đáp ứng yêu cầu bằng cách báo cáo đúng thực tế đó."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Khi nào dùng lý do \"không áp dụng\"?",
+      "back": "Khi công bố không áp dụng do đặc điểm của tổ chức, hoặc khi công bố được liệt kê trong Tiêu chuẩn Ngành không liên quan đến tác động của tổ chức."
+    },
+    {
+      "front": "Pháp luật cấm khác ràng buộc bảo mật thế nào?",
+      "back": "Pháp luật cấm: luật không cho thu thập hoặc công khai. Bảo mật: luật không cấm, nhưng tổ chức coi thông tin là bảo mật và không thể công khai."
+    },
+    {
+      "front": "Chưa có chính sách mà GRI hỏi tới thì làm gì?",
+      "back": "Báo cáo rằng chính sách chưa tồn tại. Có thể nêu lý do hoặc kế hoạch. Không cần dùng lý do \"không áp dụng\"."
+    },
+    {
+      "front": "Khi ghi \"thông tin không có sẵn hoặc chưa đầy đủ\", cần giải thích gì?",
+      "back": "Thông tin nào thiếu, vì sao thiếu, các bước đang thực hiện và thời gian dự kiến để có thông tin."
+    },
+    {
+      "front": "Lý do bỏ qua được ghi ở đâu?",
+      "back": "Trong bảng chỉ mục nội dung GRI (GRI content index)."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Công ty G chưa có chính sách cam kết tôn trọng quyền con người theo yêu cầu 2-23-b. Cách báo cáo nào đúng?",
+      "options": [
+        "Ghi \"không áp dụng\" vì chưa có chính sách",
+        "Nêu rằng công ty chưa có chính sách này, có thể kèm kế hoạch xây dựng",
+        "Ghi \"ràng buộc bảo mật\"",
+        "Không nhắc đến công bố 2-23"
+      ],
+      "correct_answer": "Nêu rằng công ty chưa có chính sách này, có thể kèm kế hoạch xây dựng",
+      "explanation": "GRI 1 dùng chính yêu cầu 2-23-b làm ví dụ: kỳ vọng này áp dụng cho mọi tổ chức. Nếu chưa có, tổ chức đáp ứng yêu cầu bằng cách báo cáo rằng hạng mục chưa tồn tại."
+    },
+    {
+      "question": "Một công ty muốn bỏ qua số liệu chất thải vì \"thu thập quá tốn chi phí\". Đánh giá nào đúng?",
+      "options": [
+        "Hợp lệ nếu ban giám đốc ký xác nhận",
+        "Hợp lệ vì chi phí là một trong 4 lý do",
+        "Hợp lệ với doanh nghiệp nhỏ",
+        "Không hợp lệ, vì chi phí không nằm trong 4 lý do được phép"
+      ],
+      "correct_answer": "Không hợp lệ, vì chi phí không nằm trong 4 lý do được phép",
+      "explanation": "GRI 1 chỉ cho phép dùng 4 lý do trong Bảng 1. Nếu chưa có dữ liệu, công ty dùng lý do thông tin không có sẵn và phải nêu các bước cùng thời gian dự kiến để có dữ liệu."
+    },
+    {
+      "question": "Luật tại một quốc gia không cho phép thu thập dữ liệu về dân tộc của người lao động. Công ty nên dùng lý do nào cho phần dữ liệu đó?",
+      "options": [
+        "Pháp luật cấm",
+        "Ràng buộc bảo mật",
+        "Thông tin chưa đầy đủ",
+        "Không áp dụng"
+      ],
+      "correct_answer": "Pháp luật cấm",
+      "explanation": "Lý do này dùng khi luật cấm thu thập hoặc công khai thông tin. Công ty phải mô tả quy định cấm cụ thể (GRI 1, Bảng 1)."
+    }
+  ]
+}

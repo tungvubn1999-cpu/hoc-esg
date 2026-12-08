@@ -1,0 +1,81 @@
+{
+  "topic_title": "Bảng chỉ mục GRI: tấm bản đồ của báo cáo",
+  "pillar": "Frameworks",
+  "difficulty": "Cơ bản",
+  "estimated_time_minutes": 8,
+  "key_takeaways": [
+    "Bảng chỉ mục nội dung GRI cho biết tổ chức đã công bố gì, theo tiêu chuẩn nào và thông tin nằm ở đâu.",
+    "Cả báo cáo tuân thủ và báo cáo tham chiếu GRI đều phải có bảng chỉ mục, nhưng bảng của báo cáo tuân thủ cần nhiều nội dung hơn.",
+    "Thông tin đã công khai ở nơi khác không cần chép lại, chỉ cần dẫn đúng vị trí trong bảng chỉ mục."
+  ],
+  "detailed_content": "VÌ SAO CẦN BẢNG CHỈ MỤC?\n\nThông tin bền vững có thể nằm rải rác trong báo cáo thường niên, trang web và báo cáo riêng. Bảng chỉ mục nội dung GRI (GRI content index) gom các vị trí đó vào một nơi để người đọc tra cứu.\n\nBẢNG CHỈ MỤC GỒM NHỮNG GÌ?\n\nCả hai cách báo cáo đều cần:\n- Tiêu đề \"GRI content index\".\n- Tuyên bố sử dụng.\n- Tên phiên bản GRI 1 đã dùng.\n- Danh sách công bố, kèm tên công bố.\n- Tên tiêu chuẩn chứa các công bố đó.\n- Vị trí của thông tin, như số trang hoặc đường dẫn.\n\nBáo cáo tuân thủ cần thêm:\n- Danh sách chủ đề trọng yếu.\n- Các lý do bỏ qua đã dùng.\n- Nếu có Tiêu chuẩn Ngành phù hợp: tên tiêu chuẩn, số tham chiếu ngành, các chủ đề ngành được xác định là không trọng yếu kèm giải thích, và các công bố trong danh sách ngành không được báo cáo kèm lý do.\n\nTUYÊN BỐ SỬ DỤNG\n\nTuyên bố có mẫu câu do GRI quy định. Với báo cáo tuân thủ, tổ chức nêu tên mình, kỳ báo cáo và việc đã báo cáo \"in accordance with the GRI Standards\". Với báo cáo tham chiếu, tổ chức nêu rằng thông tin trong bảng chỉ mục được báo cáo \"with reference to the GRI Standards\".\n\nVÍ DỤ MINH HỌA (doanh nghiệp giả định)\n\nMột phần bảng chỉ mục của công ty H:\n- 2-1 Thông tin chi tiết về tổ chức: Báo cáo thường niên, trang 5.\n- 2-7 Người lao động: Báo cáo bền vững, trang 18.\n- 303-3 Lượng nước khai thác: Báo cáo bền vững, trang 32. Bỏ qua một phần vì thông tin chưa đầy đủ, kèm giải thích.\n\nCông ty không chép lại hồ sơ doanh nghiệp vào báo cáo bền vững vì đã dẫn đến báo cáo thường niên.\n\nCÁCH ĐỌC BẢNG CHỈ MỤC TRONG 2 PHÚT\n\n1. Đọc tuyên bố sử dụng: tuân thủ hay tham chiếu?\n2. Xem kỳ báo cáo có khớp với số liệu bạn cần không.\n3. Xem danh sách chủ đề trọng yếu có hợp lý với ngành không.\n4. Đọc cột lý do bỏ qua để biết thông tin nào còn thiếu.\n\nNếu báo cáo bền vững là tài liệu riêng và không chứa bảng chỉ mục, báo cáo phải có liên kết hoặc dẫn chiếu tới bảng này.",
+  "official_sources": [
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 1: Foundation 2021, Yêu cầu 7 và Yêu cầu 8",
+      "reference_note": "Liệt kê nội dung bắt buộc của bảng chỉ mục và mẫu tuyên bố sử dụng khi báo cáo tuân thủ GRI. Phụ lục 1 có ví dụ trình bày."
+    },
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 1: Foundation 2021, phần Reporting with reference to the GRI Standards",
+      "reference_note": "Quy định nội dung bảng chỉ mục và mẫu tuyên bố sử dụng khi báo cáo tham chiếu GRI. Phụ lục 2 có ví dụ trình bày."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Bảng chỉ mục nội dung GRI trả lời câu hỏi gì?",
+      "back": "Tổ chức đã dùng tiêu chuẩn và công bố nào, và thông tin tương ứng nằm ở đâu."
+    },
+    {
+      "front": "Tuyên bố sử dụng (Statement of use)",
+      "back": "Câu theo mẫu của GRI nêu tên tổ chức, kỳ báo cáo và việc báo cáo tuân thủ hay tham chiếu GRI."
+    },
+    {
+      "front": "Bảng chỉ mục của báo cáo tuân thủ có gì mà báo cáo tham chiếu không bắt buộc?",
+      "back": "Danh sách chủ đề trọng yếu, các lý do bỏ qua đã dùng và thông tin liên quan đến Tiêu chuẩn Ngành nếu có áp dụng."
+    },
+    {
+      "front": "Có phải chép lại thông tin đã công bố trong báo cáo thường niên không?",
+      "back": "Không. Tổ chức có thể dẫn vị trí của thông tin đó trong bảng chỉ mục."
+    },
+    {
+      "front": "Báo cáo riêng không chứa bảng chỉ mục thì cần gì?",
+      "back": "Phải có liên kết hoặc dẫn chiếu tới bảng chỉ mục nội dung GRI."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Bạn muốn biết một công ty báo cáo tuân thủ GRI đã bỏ qua thông tin nào và vì sao. Nên xem ở đâu trước?",
+      "options": [
+        "Thư của chủ tịch",
+        "Bảng chỉ mục nội dung GRI",
+        "Phần giải thưởng",
+        "Bảng cân đối kế toán"
+      ],
+      "correct_answer": "Bảng chỉ mục nội dung GRI",
+      "explanation": "GRI 1, Yêu cầu 7 quy định bảng chỉ mục phải nêu các lý do bỏ qua đã dùng và vị trí của thông tin được báo cáo."
+    },
+    {
+      "question": "Cơ cấu sở hữu của công ty đã có trong báo cáo thường niên công khai. Khi lập báo cáo bền vững riêng, cách làm nào phù hợp và gọn nhất?",
+      "options": [
+        "Dùng lý do bỏ qua \"không áp dụng\"",
+        "Bắt buộc chép nguyên văn vào báo cáo bền vững",
+        "Không cần nhắc đến vì người đọc tự tìm được",
+        "Dẫn số trang của báo cáo thường niên trong bảng chỉ mục"
+      ],
+      "correct_answer": "Dẫn số trang của báo cáo thường niên trong bảng chỉ mục",
+      "explanation": "GRI 1, mục 1.4 cho phép không lặp lại thông tin đã công khai, với điều kiện bảng chỉ mục dẫn tới nơi có thông tin đó."
+    },
+    {
+      "question": "Một công ty báo cáo tuân thủ GRI và đã có Tiêu chuẩn Ngành phù hợp. Công ty xác định một chủ đề trong tiêu chuẩn đó không trọng yếu với mình. Công ty phải làm gì?",
+      "options": [
+        "Liệt kê chủ đề đó trong bảng chỉ mục và giải thích vì sao không trọng yếu",
+        "Xóa chủ đề đó mà không cần ghi chú",
+        "Vẫn phải báo cáo đầy đủ như chủ đề trọng yếu",
+        "Chuyển sang báo cáo tham chiếu"
+      ],
+      "correct_answer": "Liệt kê chủ đề đó trong bảng chỉ mục và giải thích vì sao không trọng yếu",
+      "explanation": "Đây là nội dung bắt buộc theo Yêu cầu 3-b-ii và 7-a-vi của GRI 1. Theo GRI 3, một giải thích ngắn gọn là đủ."
+    }
+  ]
+}

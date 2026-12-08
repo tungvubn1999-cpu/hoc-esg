@@ -1,0 +1,81 @@
+{
+  "topic_title": "GRI là gì? Bản đồ 3 bộ tiêu chuẩn",
+  "pillar": "Frameworks",
+  "difficulty": "Cơ bản",
+  "estimated_time_minutes": 8,
+  "key_takeaways": [
+    "GRI giúp tổ chức công khai những tác động đáng kể nhất của mình lên kinh tế, môi trường và con người, bao gồm quyền con người.",
+    "Hệ thống gồm 3 bộ: Tiêu chuẩn Chung (Universal), Tiêu chuẩn Ngành (Sector) và Tiêu chuẩn Chủ đề (Topic).",
+    "GRI quy định cần công bố thông tin gì, không đặt ra ngưỡng hay mục tiêu để chấm doanh nghiệp tốt hay xấu."
+  ],
+  "detailed_content": "GRI DÙNG ĐỂ LÀM GÌ?\n\nMột nhà máy tạo việc làm và nộp thuế, nhưng cũng dùng nước, thải khí và ảnh hưởng đến người dân xung quanh. Bộ tiêu chuẩn GRI giúp tổ chức công khai những tác động đáng kể nhất như vậy, cùng cách tổ chức quản lý chúng. Mục tiêu là minh bạch về việc tổ chức đóng góp, tích cực hay tiêu cực, cho phát triển bền vững.\n\nMọi tổ chức đều có thể dùng GRI, không phân biệt quy mô, loại hình, địa điểm hay kinh nghiệm báo cáo. Người đọc thông tin cũng đa dạng: nhà đầu tư, người lao động, cộng đồng, khách hàng, nhà nghiên cứu.\n\nBA BỘ TIÊU CHUẨN\n\n1. Tiêu chuẩn Chung (Universal Standards): áp dụng cho mọi tổ chức báo cáo tuân thủ GRI.\n- GRI 1 (Foundation 2021): mục đích, khái niệm, yêu cầu và nguyên tắc báo cáo. Đây là điểm bắt đầu.\n- GRI 2 (General Disclosures 2021): thông tin về tổ chức, như hoạt động, quản trị, chính sách và thực hành báo cáo.\n- GRI 3 (Material Topics 2021): hướng dẫn xác định chủ đề trọng yếu và công bố cách quản lý từng chủ đề.\n\n2. Tiêu chuẩn Ngành (Sector Standards): nêu những chủ đề có khả năng trọng yếu với một ngành. Nếu ngành của tổ chức đã có tiêu chuẩn, tổ chức phải dùng khi báo cáo tuân thủ GRI. Tuy vậy, tiêu chuẩn ngành không thay thế việc tự xác định chủ đề trọng yếu.\n\n3. Tiêu chuẩn Chủ đề (Topic Standards): các công bố chi tiết theo từng chủ đề, ví dụ GRI 303 về nước và nước thải, GRI 403 về an toàn và sức khỏe nghề nghiệp. Tổ chức chọn tiêu chuẩn theo danh sách chủ đề trọng yếu của mình.\n\nVÍ DỤ MINH HỌA (doanh nghiệp giả định)\n\nCông ty dệt nhuộm A lần đầu làm báo cáo. Công ty đọc GRI 1 để nắm yêu cầu, dùng GRI 2 để mô tả tổ chức, rồi dùng GRI 3 để xác định chủ đề trọng yếu. Kết quả có hai chủ đề là nước thải và an toàn lao động. Công ty chọn GRI 303 và GRI 403 để thu thập số liệu, thay vì báo cáo mọi tiêu chuẩn chủ đề hiện có.\n\nĐIỀU DỄ HIỂU LẦM\n\nGRI không phải là chứng nhận \"doanh nghiệp xanh\". GRI 1 nêu rõ bộ tiêu chuẩn không đặt ra ngưỡng, mục tiêu hay chuẩn so sánh cho kết quả tốt hoặc xấu. Một báo cáo theo GRI cho biết doanh nghiệp đã công bố thông tin ra sao. Người đọc vẫn phải tự đánh giá kết quả.",
+  "official_sources": [
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 1: Foundation 2021, mục 1.1 đến 1.3",
+      "reference_note": "Nêu mục đích của bộ tiêu chuẩn, đối tượng sử dụng và cấu trúc 3 bộ Universal, Sector, Topic. Mục 1.1 nêu rõ GRI không đặt ra ngưỡng hay mục tiêu đánh giá kết quả. Hiệu lực với thông tin công bố từ 01/01/2023."
+    },
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "A Short Introduction to the GRI Standards",
+      "reference_note": "Tóm tắt vai trò của từng bộ tiêu chuẩn và quy trình báo cáo. Tiêu chuẩn ngành hỗ trợ nhưng không thay thế việc xác định chủ đề trọng yếu."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Mục tiêu của báo cáo bền vững theo GRI là gì?",
+      "back": "Minh bạch về cách tổ chức đóng góp, hoặc hướng tới đóng góp, cho phát triển bền vững."
+    },
+    {
+      "front": "GRI 1: Foundation 2021",
+      "back": "Tiêu chuẩn nền tảng: giới thiệu mục đích, hệ thống, khái niệm chính, các yêu cầu và nguyên tắc báo cáo."
+    },
+    {
+      "front": "GRI 2: General Disclosures 2021",
+      "back": "Các công bố về tổ chức: thực hành báo cáo, hoạt động, người lao động, quản trị, chiến lược, chính sách và gắn kết bên liên quan."
+    },
+    {
+      "front": "GRI 3: Material Topics 2021",
+      "back": "Hướng dẫn từng bước xác định chủ đề trọng yếu, kèm các công bố về quy trình xác định, danh sách chủ đề và cách quản lý."
+    },
+    {
+      "front": "Tiêu chuẩn Ngành khác Tiêu chuẩn Chủ đề thế nào?",
+      "back": "Tiêu chuẩn Ngành gợi ý những chủ đề có khả năng trọng yếu với một ngành. Tiêu chuẩn Chủ đề chứa các công bố chi tiết để báo cáo về một chủ đề cụ thể."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Một công ty thực phẩm lần đầu lập báo cáo tuân thủ GRI và chưa biết nên báo cáo chủ đề nào. Công ty nên dùng tiêu chuẩn nào để xác định chủ đề trọng yếu?",
+      "options": [
+        "GRI 2: General Disclosures 2021",
+        "GRI 3: Material Topics 2021",
+        "GRI 303: Water and Effluents 2018",
+        "Chọn ngay mọi Tiêu chuẩn Chủ đề"
+      ],
+      "correct_answer": "GRI 3: Material Topics 2021",
+      "explanation": "GRI 3 hướng dẫn từng bước xác định chủ đề trọng yếu. GRI 2 dùng để công bố thông tin về tổ chức. Tiêu chuẩn Chủ đề như GRI 303 chỉ được chọn sau khi đã có danh sách chủ đề trọng yếu (GRI 1, mục 1.3)."
+    },
+    {
+      "question": "Giám đốc công ty nói: \"Chúng ta báo cáo theo GRI, nghĩa là GRI đã công nhận mức phát thải của chúng ta đạt chuẩn.\" Nhận định nào đúng?",
+      "options": [
+        "Đúng, vì GRI quy định mức phát thải tối đa cho từng ngành",
+        "Đúng, nếu công ty đã gửi báo cáo cho GRI",
+        "Sai, vì GRI không đặt ra ngưỡng hay mục tiêu để đánh giá kết quả tốt hoặc xấu",
+        "Sai, vì GRI chỉ áp dụng cho chủ đề xã hội"
+      ],
+      "correct_answer": "Sai, vì GRI không đặt ra ngưỡng hay mục tiêu để đánh giá kết quả tốt hoặc xấu",
+      "explanation": "GRI 1, mục 1.1 nêu rõ bộ tiêu chuẩn không đặt ra phân bổ, ngưỡng, mục tiêu hay chuẩn so sánh. Việc thông báo cho GRI là một yêu cầu báo cáo, không phải sự công nhận về kết quả."
+    },
+    {
+      "question": "Một công ty dầu khí muốn báo cáo tuân thủ GRI. Ngành này đã có Tiêu chuẩn Ngành. Công ty nên làm gì?",
+      "options": [
+        "Dùng Tiêu chuẩn Ngành và vẫn tự xác định chủ đề trọng yếu theo bối cảnh của mình",
+        "Chép nguyên danh sách chủ đề trong Tiêu chuẩn Ngành làm chủ đề trọng yếu",
+        "Bỏ qua Tiêu chuẩn Ngành vì chỉ mang tính tham khảo",
+        "Dùng Tiêu chuẩn Ngành thay cho cả GRI 1, GRI 2 và GRI 3"
+      ],
+      "correct_answer": "Dùng Tiêu chuẩn Ngành và vẫn tự xác định chủ đề trọng yếu theo bối cảnh của mình",
+      "explanation": "Khi có Tiêu chuẩn Ngành phù hợp, tổ chức phải dùng nếu báo cáo tuân thủ GRI. Tiêu chuẩn này chỉ hỗ trợ, không thay thế việc xác định chủ đề trọng yếu, và cả ba Tiêu chuẩn Chung vẫn phải áp dụng."
+    }
+  ]
+}

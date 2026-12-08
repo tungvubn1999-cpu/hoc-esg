@@ -1,0 +1,81 @@
+{
+  "topic_title": "Ôn tập tuần 1: đọc một báo cáo GRI",
+  "pillar": "Frameworks",
+  "difficulty": "Trung cấp",
+  "estimated_time_minutes": 8,
+  "key_takeaways": [
+    "Một báo cáo tuân thủ GRI đi theo mạch: tổ chức là ai, tác động nào đáng kể nhất, quản lý ra sao và kết quả thế nào.",
+    "Bảng chỉ mục nội dung GRI là nơi bắt đầu tốt nhất khi đọc một báo cáo.",
+    "Tuyên bố theo GRI nói về cách công bố thông tin, không chứng nhận doanh nghiệp hoạt động tốt."
+  ],
+  "detailed_content": "TOÀN CẢNH TUẦN 1\n\n- GRI 1: luật chơi. Gồm 4 khái niệm, 9 yêu cầu để báo cáo tuân thủ và 8 nguyên tắc.\n- GRI 2: tổ chức là ai. Gồm 30 công bố về hồ sơ, người lao động, quản trị, chính sách và gắn kết.\n- GRI 3: điều gì trọng yếu. Gồm 4 bước hướng dẫn và 3 công bố.\n- Tiêu chuẩn Ngành: gợi ý những chủ đề có khả năng trọng yếu với ngành.\n- Tiêu chuẩn Chủ đề: công bố chi tiết cho từng chủ đề. Đây là nội dung của tuần 2.\n\nCÁC CON SỐ CẦN NHỚ\n\n- 3 bộ tiêu chuẩn.\n- 4 khái niệm nền tảng: tác động, chủ đề trọng yếu, thẩm định, bên liên quan.\n- 9 yêu cầu để tuân thủ, 3 yêu cầu để tham chiếu.\n- 8 nguyên tắc báo cáo.\n- 4 lý do bỏ qua.\n- 7 công bố không được bỏ qua: 2-1 đến 2-5, 3-1, 3-2.\n- 4 bước xác định chủ đề trọng yếu.\n\nCHECKLIST ĐỌC BÁO CÁO TRONG 10 PHÚT\n\n1. Tuyên bố sử dụng: tuân thủ hay tham chiếu? Kỳ báo cáo nào?\n2. Phạm vi (2-2): có bỏ sót công ty con nào so với báo cáo tài chính không?\n3. Quy trình (3-1): đã tham vấn ai? Có người bị ảnh hưởng không?\n4. Danh sách (3-2): có hợp lý với ngành không? Có thay đổi gì?\n5. Quản lý (3-3): có mục tiêu, tiến độ và bài học không?\n6. Lý do bỏ qua: bỏ qua gì, có lặp lại nhiều không?\n7. Cân bằng: có nói về tin xấu không?\n8. Đảm bảo độc lập (2-5): có không, phạm vi và mức độ đảm bảo ra sao?\n\nVÍ DỤ MINH HỌA (doanh nghiệp giả định)\n\nBáo cáo của tập đoàn Q tuyên bố tuân thủ GRI. Khi dùng checklist, bạn thấy: danh sách chủ đề trọng yếu đầy đủ, nhưng không có phần mô tả quy trình xác định. Công bố 3-1 thuộc nhóm không được bỏ qua. Vì vậy, tuyên bố tuân thủ của Q có vấn đề, dù báo cáo được thiết kế đẹp và có nhiều số liệu.\n\nBÀI TẬP CUỐI TUẦN\n\nTìm báo cáo bền vững của một công ty niêm yết mà bạn quan tâm và áp dụng 8 câu hỏi trên. Ghi lại một điểm tốt và một điểm cần làm rõ.",
+  "official_sources": [
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 1: Foundation 2021",
+      "reference_note": "Cơ sở cho 4 khái niệm, 9 yêu cầu báo cáo tuân thủ, 3 yêu cầu báo cáo tham chiếu, 8 nguyên tắc và quy định về lý do bỏ qua."
+    },
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 2: General Disclosures 2021 và GRI 3: Material Topics 2021",
+      "reference_note": "Cơ sở cho các công bố được dùng trong checklist: 2-2, 2-5, 3-1, 3-2 và 3-3. Checklist do bài học tổng hợp, không phải tài liệu của GRI."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "GRI 1, GRI 2, GRI 3 trả lời ba câu hỏi nào?",
+      "back": "GRI 1: báo cáo theo quy tắc nào? GRI 2: tổ chức là ai? GRI 3: điều gì trọng yếu và được quản lý ra sao?"
+    },
+    {
+      "front": "9 và 3 trong GRI 1 là gì?",
+      "back": "9 yêu cầu để báo cáo tuân thủ GRI và 3 yêu cầu để báo cáo tham chiếu GRI."
+    },
+    {
+      "front": "Muốn biết báo cáo bao gồm những công ty con nào thì xem công bố nào?",
+      "back": "Công bố 2-2: các đơn vị được đưa vào báo cáo bền vững."
+    },
+    {
+      "front": "Muốn biết báo cáo có được bên thứ ba đảm bảo không thì xem công bố nào?",
+      "back": "Công bố 2-5: đảm bảo độc lập."
+    },
+    {
+      "front": "7 công bố không được phép bỏ qua",
+      "back": "2-1, 2-2, 2-3, 2-4, 2-5, 3-1 và 3-2."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Một báo cáo tuyên bố tuân thủ GRI, có danh sách chủ đề trọng yếu nhưng không mô tả quy trình xác định chúng và ghi lý do \"bảo mật\". Kết luận nào đúng?",
+      "options": [
+        "Hợp lệ, vì bảo mật là lý do được chấp nhận",
+        "Không đáp ứng yêu cầu tuân thủ, vì 3-1 không được phép bỏ qua",
+        "Hợp lệ, vì đã có 3-2",
+        "Hợp lệ nếu báo cáo có trên 100 trang"
+      ],
+      "correct_answer": "Không đáp ứng yêu cầu tuân thủ, vì 3-1 không được phép bỏ qua",
+      "explanation": "GRI 1, Yêu cầu 6 nêu các công bố không được dùng lý do bỏ qua, trong đó có 3-1. Thiếu 3-1 nghĩa là chưa đáp ứng đủ 9 yêu cầu."
+    },
+    {
+      "question": "Tập đoàn có 10 công ty con trong báo cáo tài chính hợp nhất đã kiểm toán nhưng báo cáo bền vững chỉ gồm 6. Theo GRI 2, điều gì là bắt buộc?",
+      "options": [
+        "Phải đưa đủ 10 công ty con mới được công bố báo cáo",
+        "Không cần nêu vì hai loại báo cáo khác nhau",
+        "Phải liệt kê các đơn vị trong báo cáo và nêu rõ sự khác biệt giữa hai danh sách",
+        "Phải bỏ 4 công ty con khỏi báo cáo tài chính"
+      ],
+      "correct_answer": "Phải liệt kê các đơn vị trong báo cáo và nêu rõ sự khác biệt giữa hai danh sách",
+      "explanation": "Công bố 2-2 yêu cầu liệt kê các đơn vị và nêu điểm khác so với báo cáo tài chính. GRI 1, mục 5.1 khuyến nghị dùng cùng nhóm đơn vị cho cả hai loại báo cáo."
+    },
+    {
+      "question": "Bạn bè nói: \"Công ty này báo cáo tuân thủ GRI nên chắc chắn bền vững hơn công ty kia.\" Phản hồi nào chính xác nhất?",
+      "options": [
+        "Đúng, vì GRI xếp hạng mức độ bền vững",
+        "Đúng, vì GRI kiểm tra nhà máy trước khi cho tuyên bố",
+        "Sai, vì báo cáo GRI chỉ có thông tin tài chính",
+        "Chưa chắc, vì tuân thủ GRI nói về cách công bố, còn kết quả phải đọc số liệu và cách quản lý"
+      ],
+      "correct_answer": "Chưa chắc, vì tuân thủ GRI nói về cách công bố, còn kết quả phải đọc số liệu và cách quản lý",
+      "explanation": "GRI 1, mục 1.1 nêu bộ tiêu chuẩn không đặt ra ngưỡng hay chuẩn so sánh cho kết quả tốt hoặc xấu. Báo cáo giúp người đọc có thông tin để tự đánh giá."
+    }
+  ]
+}

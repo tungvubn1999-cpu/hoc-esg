@@ -1,0 +1,81 @@
+{
+  "topic_title": "4 khái niệm nền tảng của GRI",
+  "pillar": "Frameworks",
+  "difficulty": "Cơ bản",
+  "estimated_time_minutes": 8,
+  "key_takeaways": [
+    "Tác động theo GRI là ảnh hưởng của tổ chức lên kinh tế, môi trường và con người, không phải ảnh hưởng của bên ngoài lên lợi nhuận.",
+    "Chủ đề trọng yếu là những chủ đề thể hiện các tác động đáng kể nhất, và không được hạ ưu tiên chỉ vì chưa trọng yếu về tài chính.",
+    "Thẩm định và gắn kết với bên liên quan giúp tổ chức nhận diện các tác động đáng kể nhất."
+  ],
+  "detailed_content": "Bốn khái niệm dưới đây liên kết với nhau: tổ chức gây ra TÁC ĐỘNG lên các BÊN LIÊN QUAN, dùng THẨM ĐỊNH để nhận diện và xử lý tác động tiêu cực, rồi ưu tiên báo cáo các CHỦ ĐỀ TRỌNG YẾU.\n\n1. TÁC ĐỘNG (IMPACT)\n\nLà ảnh hưởng mà tổ chức gây ra hoặc có thể gây ra lên kinh tế, môi trường và con người, bao gồm quyền con người, do hoạt động hoặc quan hệ kinh doanh của mình. Tác động có thể là thực tế hoặc tiềm ẩn, tiêu cực hoặc tích cực, ngắn hạn hoặc dài hạn, có chủ đích hoặc không, đảo ngược được hoặc không.\n\nCụm từ \"quan hệ kinh doanh\" rất quan trọng: điều kiện làm việc tại nhà cung cấp cũng có thể thuộc phạm vi cần xem xét.\n\n2. CHỦ ĐỀ TRỌNG YẾU (MATERIAL TOPICS)\n\nLà các chủ đề thể hiện những tác động đáng kể nhất của tổ chức. Ví dụ: chống tham nhũng, an toàn và sức khỏe nghề nghiệp, nước và nước thải.\n\nGRI nhìn từ trong ra ngoài: doanh nghiệp ảnh hưởng thế nào đến thế giới. Một chủ đề đã được xác định là trọng yếu theo GRI không được hạ ưu tiên với lý do chưa ảnh hưởng đến tài chính. GRI 1 cũng lưu ý rằng phần lớn các tác động rồi sẽ trở thành vấn đề trọng yếu về tài chính.\n\n3. THẨM ĐỊNH (DUE DILIGENCE)\n\nLà quy trình tổ chức nhận diện, phòng ngừa, giảm thiểu và giải trình cách xử lý các tác động tiêu cực thực tế và tiềm ẩn. Cách xử lý phụ thuộc vào mức độ liên quan:\n- Tự gây ra hoặc góp phần gây ra: cần khắc phục, hoặc hợp tác khắc phục hậu quả.\n- Liên quan trực tiếp qua quan hệ kinh doanh: cần tìm cách phòng ngừa hoặc giảm thiểu, dù không góp phần gây ra. Tổ chức không có trách nhiệm khắc phục nhưng có thể tham gia.\n\nNếu không thể xử lý mọi tác động cùng lúc, tổ chức ưu tiên tác động tiêu cực tiềm ẩn theo mức độ nghiêm trọng và khả năng xảy ra. Riêng với quyền con người, mức độ nghiêm trọng được đặt trước khả năng xảy ra.\n\n4. BÊN LIÊN QUAN (STAKEHOLDER)\n\nLà cá nhân hoặc nhóm có lợi ích bị ảnh hưởng, hoặc có thể bị ảnh hưởng, bởi hoạt động của tổ chức. Họ không nhất thiết có quan hệ trực tiếp với tổ chức. Công nhân của nhà cung cấp hay người dân sống xa nhà máy đều có thể là bên liên quan.\n\nVÍ DỤ MINH HỌA (doanh nghiệp giả định)\n\nNhà máy B xả nước thải vào một con sông. Tác động là chất lượng nước suy giảm. Bên liên quan gồm cả các hộ nuôi cá ở hạ lưu, dù họ chưa từng làm việc với nhà máy. Thẩm định gồm quan trắc, tham vấn người dân, nâng cấp hệ thống xử lý và khắc phục thiệt hại đã gây ra. Nếu đây là một trong những tác động đáng kể nhất, \"nước và nước thải\" là chủ đề trọng yếu, kể cả khi nhà máy chưa tốn chi phí nào vì việc này.",
+  "official_sources": [
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 1: Foundation 2021, mục 2 (Key concepts)",
+      "reference_note": "Định nghĩa 4 khái niệm: tác động (2.1), chủ đề trọng yếu (2.2), thẩm định (2.3) và bên liên quan (2.4). Box 1 giải thích quan hệ giữa báo cáo bền vững và trọng yếu tài chính."
+    },
+    {
+      "organization": "OECD",
+      "document_name": "OECD Guidelines for Multinational Enterprises; OECD Due Diligence Guidance for Responsible Business Conduct",
+      "reference_note": "Được GRI 1, mục 2.3 dẫn chiếu là các văn kiện trình bày chi tiết về thẩm định, cùng với Nguyên tắc Hướng dẫn của Liên Hợp Quốc về Kinh doanh và Quyền con người."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Tác động (Impact) theo GRI",
+      "back": "Ảnh hưởng mà tổ chức gây ra hoặc có thể gây ra lên kinh tế, môi trường và con người, bao gồm quyền con người, do hoạt động hoặc quan hệ kinh doanh."
+    },
+    {
+      "front": "Chủ đề trọng yếu (Material topics) theo GRI",
+      "back": "Các chủ đề thể hiện những tác động đáng kể nhất của tổ chức lên kinh tế, môi trường và con người, bao gồm quyền con người."
+    },
+    {
+      "front": "Thẩm định (Due diligence) theo GRI",
+      "back": "Quy trình nhận diện, phòng ngừa, giảm thiểu và giải trình cách tổ chức xử lý các tác động tiêu cực thực tế và tiềm ẩn."
+    },
+    {
+      "front": "Bên liên quan (Stakeholder) theo GRI",
+      "back": "Cá nhân hoặc nhóm có lợi ích bị ảnh hưởng, hoặc có thể bị ảnh hưởng, bởi hoạt động của tổ chức."
+    },
+    {
+      "front": "Với tác động tiềm ẩn đến quyền con người, yếu tố nào được ưu tiên?",
+      "back": "Mức độ nghiêm trọng được đặt trước khả năng xảy ra."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Một công ty xi măng xác định bụi ảnh hưởng đến khu dân cư là một trong các tác động đáng kể nhất. Phòng tài chính đề nghị bỏ chủ đề này khỏi báo cáo GRI vì chưa ảnh hưởng đến lợi nhuận. Cách xử lý nào đúng?",
+      "options": [
+        "Bỏ chủ đề này, vì GRI chỉ quan tâm đến trọng yếu tài chính",
+        "Bỏ chủ đề này cho đến khi có khiếu nại chính thức",
+        "Chỉ báo cáo nếu nhà đầu tư yêu cầu",
+        "Giữ chủ đề này, vì trọng yếu theo GRI dựa trên mức độ đáng kể của tác động"
+      ],
+      "correct_answer": "Giữ chủ đề này, vì trọng yếu theo GRI dựa trên mức độ đáng kể của tác động",
+      "explanation": "Theo GRI 1, mục 2.2 và Box 1, chủ đề trọng yếu được xác định theo tác động đáng kể nhất và không được hạ ưu tiên vì lý do chưa trọng yếu về tài chính."
+    },
+    {
+      "question": "Công ty may C phát hiện một nhà cung cấp vải vi phạm an toàn lao động. Công ty không gây ra và không góp phần vào vi phạm, nhưng vi phạm liên quan trực tiếp đến sản phẩm của công ty. Theo GRI 1, công ty nên làm gì?",
+      "options": [
+        "Tìm cách phòng ngừa hoặc giảm thiểu tác động, dù không góp phần gây ra",
+        "Không cần làm gì, vì đây là việc của nhà cung cấp",
+        "Chịu toàn bộ trách nhiệm khắc phục như bên gây ra",
+        "Chỉ cần xóa tên nhà cung cấp khỏi báo cáo"
+      ],
+      "correct_answer": "Tìm cách phòng ngừa hoặc giảm thiểu tác động, dù không góp phần gây ra",
+      "explanation": "GRI 1, mục 2.3: với tác động liên quan trực tiếp qua quan hệ kinh doanh, tổ chức nên tìm cách phòng ngừa hoặc giảm thiểu. Tổ chức không có trách nhiệm khắc phục nhưng có thể tham gia."
+    },
+    {
+      "question": "Một nhà máy thủy điện lập danh sách bên liên quan và chỉ ghi cổ đông, khách hàng và nhân viên. Người dân hạ lưu bị ảnh hưởng dòng chảy nhưng chưa từng liên hệ với nhà máy. Nhận định nào đúng?",
+      "options": [
+        "Danh sách đủ, vì bên liên quan phải có hợp đồng với tổ chức",
+        "Cần bổ sung người dân hạ lưu, vì lợi ích của họ bị ảnh hưởng dù không có quan hệ trực tiếp",
+        "Chỉ bổ sung khi người dân gửi đơn khiếu nại",
+        "Chỉ bổ sung nếu người dân là cổ đông"
+      ],
+      "correct_answer": "Cần bổ sung người dân hạ lưu, vì lợi ích của họ bị ảnh hưởng dù không có quan hệ trực tiếp",
+      "explanation": "GRI 1, mục 2.4 nêu rõ bên liên quan không phải lúc nào cũng có quan hệ trực tiếp với tổ chức. Người sống xa nơi hoạt động vẫn có thể bị ảnh hưởng và có thể không biết mình là bên liên quan."
+    }
+  ]
+}

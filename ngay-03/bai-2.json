@@ -1,0 +1,81 @@
+{
+  "topic_title": "GRI 2: Ai chịu trách nhiệm về ESG?",
+  "pillar": "Governance",
+  "difficulty": "Trung cấp",
+  "estimated_time_minutes": 8,
+  "key_takeaways": [
+    "Công bố 2-9 đến 2-21 cho biết ai giám sát tác động của tổ chức, họ được chọn, đánh giá và trả thù lao ra sao.",
+    "Tổ chức phải nêu cơ quan quản trị cao nhất có chịu trách nhiệm xem xét và phê duyệt thông tin báo cáo hay không, và giải thích nếu không.",
+    "Công bố 2-21 so sánh tổng thu nhập năm của người được trả cao nhất với mức trung vị của những người lao động còn lại."
+  ],
+  "detailed_content": "Cam kết ESG chỉ đáng tin khi có người chịu trách nhiệm. Phần 3 của GRI 2 có 13 công bố để làm rõ điều đó. \"Cơ quan quản trị cao nhất\" là cơ quan quản trị có thẩm quyền cao nhất trong tổ chức. Ở nhiều công ty cổ phần tại Việt Nam, đó thường là hội đồng quản trị.\n\nNHÓM 1: CƠ CẤU (2-9 ĐẾN 2-11)\n\n- 2-9: cơ cấu quản trị, các ủy ban và thành phần, như thành viên điều hành, tính độc lập, giới tính, năng lực.\n- 2-10: quy trình và tiêu chí đề cử, lựa chọn.\n- 2-11: người đứng đầu cơ quan quản trị cao nhất có đồng thời là lãnh đạo điều hành không. Nếu có, phải giải thích lý do và cách kiểm soát xung đột lợi ích.\n\nNHÓM 2: GIÁM SÁT TÁC ĐỘNG (2-12 ĐẾN 2-14)\n\n- 2-12: vai trò trong chiến lược và giám sát việc quản lý tác động.\n- 2-13: cách giao trách nhiệm cho lãnh đạo điều hành hoặc nhân viên, và tần suất báo cáo lại.\n- 2-14: có chịu trách nhiệm xem xét và phê duyệt thông tin báo cáo, bao gồm chủ đề trọng yếu, hay không. Nếu không, phải giải thích.\n\nNHÓM 3: LIÊM CHÍNH VÀ NĂNG LỰC (2-15 ĐẾN 2-18)\n\n- 2-15: xung đột lợi ích.\n- 2-16: cách chuyển các mối quan ngại nghiêm trọng lên cấp cao nhất, kèm số lượng và tính chất.\n- 2-17: biện pháp nâng cao hiểu biết về phát triển bền vững.\n- 2-18: cách đánh giá kết quả giám sát tác động.\n\nNHÓM 4: THÙ LAO (2-19 ĐẾN 2-21)\n\n- 2-19: chính sách thù lao và mối liên hệ với việc quản lý tác động.\n- 2-20: quy trình xác định thù lao.\n- 2-21: tỷ lệ giữa tổng thu nhập năm của người được trả cao nhất và mức trung vị của mọi người lao động còn lại, cùng tỷ lệ về mức tăng.\n\nCách chia bốn nhóm ở trên nhằm giúp bạn dễ nhớ, không phải cách phân loại của GRI.\n\nVÍ DỤ MINH HỌA (doanh nghiệp giả định)\n\nTại công ty J, người có thu nhập cao nhất nhận 6 tỷ đồng/năm. Mức trung vị của những người lao động còn lại là 200 triệu đồng/năm. Tỷ lệ ở 2-21-a là 6.000 / 200 = 30, tức 30:1. Con số này cần đi kèm bối cảnh và cách tính. GRI không quy định mức nào là tốt hay xấu.\n\nDẤU HIỆU CẦN XEM KỸ\n\nBáo cáo nêu mục tiêu lớn nhưng không cho biết ai chịu trách nhiệm, bao lâu báo cáo một lần, và thù lao lãnh đạo có gắn với kết quả hay không.",
+  "official_sources": [
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 2: General Disclosures 2021, công bố 2-9 đến 2-21",
+      "reference_note": "Yêu cầu thông tin về cơ cấu quản trị, thành phần, vai trò giám sát tác động, xung đột lợi ích, năng lực, đánh giá và thù lao."
+    },
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 2: General Disclosures 2021, phần Glossary",
+      "reference_note": "Định nghĩa cơ quan quản trị cao nhất là cơ quan quản trị có thẩm quyền cao nhất trong tổ chức. Với mô hình hai tầng, cả hai tầng đều thuộc định nghĩa."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Cơ quan quản trị cao nhất (Highest governance body)",
+      "back": "Cơ quan quản trị có thẩm quyền cao nhất trong tổ chức."
+    },
+    {
+      "front": "Công bố 2-11 hỏi điều gì?",
+      "back": "Người đứng đầu cơ quan quản trị cao nhất có đồng thời là lãnh đạo điều hành cấp cao không. Nếu có, nêu chức năng, lý do và cách phòng ngừa, giảm thiểu xung đột lợi ích."
+    },
+    {
+      "front": "Công bố 2-14 hỏi điều gì?",
+      "back": "Cơ quan quản trị cao nhất có chịu trách nhiệm xem xét và phê duyệt thông tin báo cáo, bao gồm chủ đề trọng yếu, hay không."
+    },
+    {
+      "front": "Công thức tỷ lệ 2-21-a",
+      "back": "Tổng thu nhập năm của người được trả cao nhất chia cho trung vị tổng thu nhập năm của mọi người lao động, không tính người được trả cao nhất."
+    },
+    {
+      "front": "Công bố 2-19 liên kết thù lao với điều gì?",
+      "back": "Với mục tiêu và kết quả quản lý tác động của tổ chức lên kinh tế, môi trường và con người."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Tại một công ty, chủ tịch hội đồng quản trị cũng là tổng giám đốc. Theo công bố 2-11, công ty cần làm gì?",
+      "options": [
+        "Tách hai vị trí trước khi được báo cáo theo GRI",
+        "Giải thích chức năng, lý do và cách phòng ngừa, giảm thiểu xung đột lợi ích",
+        "Không cần nêu nếu cổ đông đã biết",
+        "Chỉ nêu tên người giữ chức vụ"
+      ],
+      "correct_answer": "Giải thích chức năng, lý do và cách phòng ngừa, giảm thiểu xung đột lợi ích",
+      "explanation": "Công bố 2-11 yêu cầu minh bạch, không yêu cầu tách vị trí trong phạm vi GRI. Công ty vẫn phải tuân theo luật áp dụng cho mình về việc kiêm nhiệm."
+    },
+    {
+      "question": "Người được trả cao nhất nhận 3 tỷ đồng/năm. Trung vị của những người lao động còn lại là 150 triệu đồng/năm. Tỷ lệ theo 2-21-a là bao nhiêu?",
+      "options": [
+        "2:1",
+        "15:1",
+        "20:1",
+        "45:1"
+      ],
+      "correct_answer": "20:1",
+      "explanation": "3.000 triệu chia cho 150 triệu bằng 20. Công bố 2-21 dùng trung vị, không dùng trung bình cộng, và không tính người được trả cao nhất vào nhóm so sánh."
+    },
+    {
+      "question": "Phòng truyền thông tự duyệt báo cáo bền vững, hội đồng quản trị không tham gia. Công ty muốn báo cáo tuân thủ GRI thì phải xử lý công bố 2-14 thế nào?",
+      "options": [
+        "Nêu rằng hội đồng quản trị không chịu trách nhiệm phê duyệt và giải thích lý do",
+        "Ghi rằng hội đồng quản trị đã duyệt",
+        "Bỏ trống công bố này",
+        "Ghi \"không áp dụng\" vì hội đồng quản trị không tham gia"
+      ],
+      "correct_answer": "Nêu rằng hội đồng quản trị không chịu trách nhiệm phê duyệt và giải thích lý do",
+      "explanation": "Yêu cầu 2-14-b nêu rõ: nếu cơ quan quản trị cao nhất không chịu trách nhiệm xem xét và phê duyệt, tổ chức phải giải thích lý do."
+    }
+  ]
+}

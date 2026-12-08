@@ -1,0 +1,81 @@
+{
+  "topic_title": "8 nguyên tắc của một báo cáo tốt",
+  "pillar": "Frameworks",
+  "difficulty": "Cơ bản",
+  "estimated_time_minutes": 8,
+  "key_takeaways": [
+    "GRI 1 có 8 nguyên tắc: chính xác, cân bằng, rõ ràng, so sánh được, đầy đủ, bối cảnh phát triển bền vững, kịp thời và kiểm chứng được.",
+    "Áp dụng cả 8 nguyên tắc là bắt buộc khi báo cáo tuân thủ GRI và được khuyến nghị khi báo cáo tham chiếu GRI.",
+    "Nguyên tắc cân bằng yêu cầu trình bày công bằng cả tác động tiêu cực lẫn tích cực, không chỉ kể tin tốt."
+  ],
+  "detailed_content": "Hai công ty cùng báo cáo về nước thải. Một bên chỉ đăng ảnh hồ cá trong nhà máy. Bên kia nêu số liệu ba năm, cách đo và cả lần vượt chuẩn. Báo cáo thứ hai hữu ích hơn, và 8 nguyên tắc của GRI 1 giải thích vì sao.\n\nNHÓM 1: THÔNG TIN ĐÚNG VÀ ĐỦ\n\n- Chính xác (Accuracy): thông tin đúng và đủ chi tiết để đánh giá tác động. Nên nêu rõ số nào được đo, số nào được ước tính và giả định đã dùng.\n- Cân bằng (Balance): trình bày không thiên lệch, phản ánh công bằng tác động tiêu cực và tích cực.\n- Đầy đủ (Completeness): cung cấp đủ thông tin để đánh giá tác động trong kỳ báo cáo.\n- Kiểm chứng được (Verifiability): thu thập và lưu trữ thông tin sao cho người khác có thể kiểm tra chất lượng.\n\nNHÓM 2: THÔNG TIN DỄ DÙNG\n\n- Rõ ràng (Clarity): dễ tiếp cận và dễ hiểu. Nên tránh thuật ngữ lạ hoặc giải thích khi phải dùng.\n- So sánh được (Comparability): nhất quán để so sánh qua thời gian và với tổ chức khác. GRI khuyến nghị trình bày kỳ hiện tại và ít nhất hai kỳ trước.\n- Kịp thời (Timeliness): công bố đều đặn và đủ sớm để người đọc ra quyết định.\n\nNHÓM 3: ĐẶT TRONG BỨC TRANH LỚN\n\n- Bối cảnh phát triển bền vững (Sustainability context): đặt tác động trong bối cảnh rộng hơn. Ví dụ, nêu lượng nước sử dụng trong tương quan với khả năng đáp ứng của lưu vực, hoặc mức giảm phát thải so với mục tiêu của Thỏa thuận Paris.\n\nCách chia ba nhóm ở trên nhằm giúp bạn dễ nhớ, không phải cách phân loại của GRI.\n\nVÍ DỤ MINH HỌA (doanh nghiệp giả định)\n\nCông ty thép E viết: \"Cường độ phát thải giảm 10%\". Câu này đúng nhưng chưa đủ, vì tổng phát thải tăng 5% do sản lượng tăng. Bản sửa nêu cả tổng phát thải và cường độ trên mỗi tấn thép trong ba năm, kèm cách tính. Nhờ vậy, thông tin cân bằng hơn, dễ so sánh hơn và kiểm chứng được.\n\nMẸO ÁP DỤNG\n\nTrước khi công bố một con số, hãy hỏi: Số này từ đâu ra? Có tin xấu nào bị bỏ sót không? Người đọc có so sánh được với năm trước không?",
+  "official_sources": [
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 1: Foundation 2021, mục 4 (Reporting principles)",
+      "reference_note": "Quy định 8 nguyên tắc báo cáo. Mỗi nguyên tắc gồm một yêu cầu và phần hướng dẫn áp dụng."
+    },
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 1: Foundation 2021, mục 3",
+      "reference_note": "Yêu cầu 1 bắt buộc áp dụng mọi nguyên tắc khi báo cáo tuân thủ GRI. Khi báo cáo tham chiếu, tổ chức nên áp dụng."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Kể tên 8 nguyên tắc báo cáo của GRI 1",
+      "back": "Chính xác, cân bằng, rõ ràng, so sánh được, đầy đủ, bối cảnh phát triển bền vững, kịp thời, kiểm chứng được."
+    },
+    {
+      "front": "Nguyên tắc cân bằng (Balance)",
+      "back": "Báo cáo không thiên lệch và trình bày công bằng các tác động tiêu cực và tích cực của tổ chức."
+    },
+    {
+      "front": "Nguyên tắc kiểm chứng được (Verifiability)",
+      "back": "Thu thập, ghi chép, tổng hợp và phân tích thông tin sao cho có thể kiểm tra để xác định chất lượng."
+    },
+    {
+      "front": "GRI khuyến nghị trình bày số liệu của bao nhiêu kỳ?",
+      "back": "Kỳ hiện tại và ít nhất hai kỳ trước đó, theo hướng dẫn của nguyên tắc so sánh được."
+    },
+    {
+      "front": "Nguyên tắc bối cảnh phát triển bền vững (Sustainability context)",
+      "back": "Báo cáo thông tin về tác động của tổ chức trong bối cảnh rộng hơn của phát triển bền vững."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Báo cáo của một công ty hóa chất dành 10 trang cho chương trình trồng cây nhưng không nhắc đến sự cố rò rỉ lớn trong năm. Nguyên tắc nào bị vi phạm rõ nhất?",
+      "options": [
+        "Kịp thời",
+        "Rõ ràng",
+        "Cân bằng",
+        "So sánh được"
+      ],
+      "correct_answer": "Cân bằng",
+      "explanation": "Theo hướng dẫn của nguyên tắc cân bằng, tổ chức không nên bỏ qua thông tin liên quan về tác động tiêu cực và không nên nhấn mạnh quá mức tin tích cực (GRI 1, mục 4). Việc bỏ sót sự cố cũng ảnh hưởng đến tính đầy đủ."
+    },
+    {
+      "question": "Công ty chưa lắp đồng hồ ở một kho hàng nên phải ước tính lượng điện. Cách trình bày nào phù hợp nhất với nguyên tắc chính xác?",
+      "options": [
+        "Nêu rõ đây là số ước tính, kèm giả định, phương pháp và hạn chế",
+        "Trình bày như số đo thực tế để báo cáo gọn hơn",
+        "Làm tròn lên để thể hiện sự thận trọng, không cần ghi chú",
+        "Dùng số liệu của một công ty khác cùng ngành"
+      ],
+      "correct_answer": "Nêu rõ đây là số ước tính, kèm giả định, phương pháp và hạn chế",
+      "explanation": "GRI 1 cho phép dùng số ước tính. Tổ chức nên chỉ rõ dữ liệu nào được ước tính, giải thích giả định và kỹ thuật, cùng các hạn chế của ước tính."
+    },
+    {
+      "question": "Năm nay công ty chỉ công bố phát thải trên mỗi sản phẩm, trong khi các năm trước công bố tổng phát thải. Nên làm gì để tăng khả năng so sánh?",
+      "options": [
+        "Giữ nguyên, vì chỉ số tương đối luôn tốt hơn số tuyệt đối",
+        "Xóa số liệu các năm trước khỏi trang web",
+        "Chỉ công bố phần trăm thay đổi",
+        "Công bố cả tổng phát thải và phát thải trên mỗi sản phẩm cho nhiều kỳ"
+      ],
+      "correct_answer": "Công bố cả tổng phát thải và phát thải trên mỗi sản phẩm cho nhiều kỳ",
+      "explanation": "Hướng dẫn của nguyên tắc so sánh được khuyến nghị nêu cả số tuyệt đối và tỷ lệ, trình bày nhất quán và có ít nhất hai kỳ trước."
+    }
+  ]
+}

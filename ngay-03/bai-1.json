@@ -1,0 +1,81 @@
+{
+  "topic_title": "GRI 2: Giới thiệu tổ chức và người lao động",
+  "pillar": "Frameworks",
+  "difficulty": "Cơ bản",
+  "estimated_time_minutes": 8,
+  "key_takeaways": [
+    "GRI 2 có 30 công bố chia thành 5 phần, giúp người đọc hiểu hồ sơ, quy mô và bối cảnh của tổ chức.",
+    "Công bố 2-1 đến 2-5 nói về tổ chức và cách báo cáo, và không được phép bỏ qua.",
+    "Công bố 2-7 và 2-8 tách riêng người lao động của tổ chức và người lao động không phải là nhân viên nhưng do tổ chức kiểm soát công việc."
+  ],
+  "detailed_content": "BẢN ĐỒ GRI 2\n\nGRI 2: General Disclosures 2021 có 30 công bố trong 5 phần:\n1. Tổ chức và thực hành báo cáo: 2-1 đến 2-5.\n2. Hoạt động và người lao động: 2-6 đến 2-8.\n3. Quản trị: 2-9 đến 2-21.\n4. Chiến lược, chính sách và thực hành: 2-22 đến 2-28.\n5. Gắn kết với bên liên quan: 2-29 và 2-30.\n\nBài này học hai phần đầu.\n\nPHẦN 1: TỔ CHỨC VÀ CÁCH BÁO CÁO\n\n- 2-1: tên pháp lý, hình thức sở hữu và pháp lý, trụ sở, các quốc gia hoạt động.\n- 2-2: các đơn vị được đưa vào báo cáo bền vững, và điểm khác so với báo cáo tài chính nếu thuộc trường hợp phải nêu.\n- 2-3: kỳ báo cáo, tần suất, ngày công bố và đầu mối liên hệ.\n- 2-4: thông tin kỳ trước được trình bày lại, kèm lý do và ảnh hưởng.\n- 2-5: chính sách và thực hành về đảm bảo độc lập (external assurance).\n\nLưu ý về 2-5: công bố này yêu cầu mô tả cách tổ chức tiếp cận việc đảm bảo độc lập. GRI khuyến khích, nhưng không bắt buộc, phải có đảm bảo độc lập.\n\nPHẦN 2: HOẠT ĐỘNG VÀ NGƯỜI LAO ĐỘNG\n\n- 2-6: ngành hoạt động, chuỗi giá trị, các quan hệ kinh doanh khác và thay đổi đáng kể.\n- 2-7: tổng số người lao động, phân theo giới tính và khu vực. Cần tách theo loại hợp đồng và thời gian làm việc, như không xác định thời hạn, tạm thời, toàn thời gian, bán thời gian.\n- 2-8: tổng số người lao động không phải là nhân viên nhưng công việc do tổ chức kiểm soát, loại hình phổ biến nhất và việc họ làm.\n\nVÍ DỤ MINH HỌA (doanh nghiệp giả định)\n\nNhà máy điện tử I có 1.000 người ký hợp đồng lao động trực tiếp và 300 công nhân do công ty cho thuê lại lao động cung cấp, làm việc trên dây chuyền theo điều hành của nhà máy. Nhà máy báo cáo 1.000 người ở 2-7 và 300 người ở 2-8. Nếu chỉ nêu con số 1.000, người đọc sẽ không thấy nhà máy phụ thuộc bao nhiêu vào lao động thuê lại.\n\nNhà máy cũng cần nêu phương pháp tính: theo đầu người hay quy đổi toàn thời gian (FTE), tại cuối kỳ hay bình quân trong kỳ.",
+  "official_sources": [
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 2: General Disclosures 2021, công bố 2-1 đến 2-5",
+      "reference_note": "Yêu cầu thông tin về tổ chức, đơn vị trong phạm vi báo cáo, kỳ báo cáo, trình bày lại thông tin và đảm bảo độc lập. Không được phép dùng lý do bỏ qua."
+    },
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 2: General Disclosures 2021, công bố 2-6 đến 2-8",
+      "reference_note": "Yêu cầu mô tả hoạt động, chuỗi giá trị, số người lao động và số người lao động không phải là nhân viên, kèm phương pháp và giả định."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "GRI 2 có bao nhiêu công bố và mấy phần?",
+      "back": "30 công bố, chia thành 5 phần."
+    },
+    {
+      "front": "Công bố 2-4 (Restatements of information)",
+      "back": "Nêu thông tin của các kỳ trước được trình bày lại, kèm lý do và ảnh hưởng của việc trình bày lại."
+    },
+    {
+      "front": "Công bố 2-5 có bắt buộc phải thuê bên thứ ba đảm bảo báo cáo không?",
+      "back": "Không. Tổ chức phải mô tả chính sách và thực hành về đảm bảo độc lập. GRI khuyến khích nhưng không bắt buộc phải có đảm bảo."
+    },
+    {
+      "front": "Công bố 2-7 khác 2-8 thế nào?",
+      "back": "2-7 là người lao động của tổ chức. 2-8 là người lao động không phải nhân viên nhưng công việc do tổ chức kiểm soát."
+    },
+    {
+      "front": "FTE là gì?",
+      "back": "Full-time equivalent, cách quy đổi số người lao động theo thời gian làm việc toàn thời gian."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Một nhà máy có 200 công nhân do công ty cho thuê lại lao động cung cấp, làm việc theo điều hành trực tiếp của nhà máy. Nhà máy nên báo cáo nhóm này ở đâu?",
+      "options": [
+        "Công bố 2-1",
+        "Công bố 2-7",
+        "Công bố 2-8",
+        "Không cần báo cáo"
+      ],
+      "correct_answer": "Công bố 2-8",
+      "explanation": "Công bố 2-8 dành cho người lao động không phải nhân viên nhưng công việc do tổ chức kiểm soát. Lao động do bên thứ ba cung cấp là một ví dụ điển hình."
+    },
+    {
+      "question": "Công ty phát hiện số liệu điện năm trước bị tính sai đáng kể và đã sửa lại. Công ty cần làm gì theo GRI 2?",
+      "options": [
+        "Nêu việc trình bày lại, lý do và ảnh hưởng theo công bố 2-4",
+        "Sửa số liệu mà không cần ghi chú",
+        "Chỉ sửa từ năm nay, giữ nguyên số cũ và không giải thích",
+        "Dùng lý do bỏ qua vì thông tin bảo mật"
+      ],
+      "correct_answer": "Nêu việc trình bày lại, lý do và ảnh hưởng theo công bố 2-4",
+      "explanation": "Công bố 2-4 yêu cầu báo cáo thông tin được trình bày lại, kèm lý do và ảnh hưởng. Công bố này thuộc nhóm không được phép bỏ qua."
+    },
+    {
+      "question": "Doanh nghiệp báo cáo tuân thủ GRI nhưng chưa thuê đơn vị đảm bảo độc lập. Nhận định nào đúng?",
+      "options": [
+        "Doanh nghiệp không được tuyên bố tuân thủ GRI",
+        "Doanh nghiệp phải ghi \"không áp dụng\" cho 2-5",
+        "GRI sẽ cử đơn vị đảm bảo đến kiểm tra",
+        "Doanh nghiệp vẫn có thể tuân thủ, nhưng phải mô tả chính sách và thực hành theo 2-5"
+      ],
+      "correct_answer": "Doanh nghiệp vẫn có thể tuân thủ, nhưng phải mô tả chính sách và thực hành theo 2-5",
+      "explanation": "GRI 1, mục 5.2 khuyến khích nhưng không bắt buộc đảm bảo độc lập. Công bố 2-5 vẫn phải được báo cáo và không được dùng lý do bỏ qua."
+    }
+  ]
+}

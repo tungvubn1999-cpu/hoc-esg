@@ -1,0 +1,81 @@
+{
+  "topic_title": "Tiêu chuẩn Ngành: ngành bạn cần chú ý gì?",
+  "pillar": "Frameworks",
+  "difficulty": "Trung cấp",
+  "estimated_time_minutes": 8,
+  "key_takeaways": [
+    "Tính đến tháng 12/2026, trang GRI liệt kê 4 Tiêu chuẩn Ngành đã có hiệu lực: GRI 11, GRI 12, GRI 13 và GRI 14.",
+    "Nếu có Tiêu chuẩn Ngành phù hợp, tổ chức báo cáo tuân thủ GRI phải xem xét từng chủ đề trong đó.",
+    "Chủ đề trong Tiêu chuẩn Ngành có thể không trọng yếu với tổ chức, nhưng phải được liệt kê và giải thích trong bảng chỉ mục."
+  ],
+  "detailed_content": "CÁC TIÊU CHUẨN NGÀNH ĐÃ CÓ HIỆU LỰC (theo trang GRI, kiểm tra tháng 12/2026)\n\n- GRI 11: Dầu khí, từ tháng 1/2023.\n- GRI 12: Than, từ tháng 1/2024.\n- GRI 13: Nông nghiệp, nuôi trồng thủy sản và đánh bắt cá, từ tháng 1/2024.\n- GRI 14: Khai khoáng, từ tháng 1/2026.\n\nGRI cho biết các tiêu chuẩn về ngân hàng, thị trường vốn và bảo hiểm đã được phê duyệt và dự kiến ra mắt năm 2027. Tiêu chuẩn cho ngành dệt may đang được xây dựng. Danh sách này sẽ thay đổi, nên hãy kiểm tra trang GRI trước khi lập báo cáo.\n\nVỚI DOANH NGHIỆP VIỆT NAM\n\nGRI 13 đáng chú ý với các doanh nghiệp trồng trọt, chăn nuôi, nuôi trồng và đánh bắt thủy sản. Doanh nghiệp dệt may hiện chưa có Tiêu chuẩn Ngành để áp dụng.\n\nCÁCH DÙNG TRONG 4 VIỆC\n\n1. Đọc phần mô tả ngành để hiểu bối cảnh.\n2. Xem xét từng chủ đề và quyết định có trọng yếu với mình không.\n3. Với chủ đề trọng yếu: báo cáo các công bố thuộc Tiêu chuẩn Chủ đề được liệt kê. Công bố nào không liên quan đến tác động của mình thì ghi \"không áp dụng\" kèm giải thích.\n4. Với chủ đề không trọng yếu: liệt kê trong bảng chỉ mục và giải thích ngắn gọn.\n\nTiêu chuẩn Ngành còn có thể có công bố ngành bổ sung. Việc báo cáo các công bố này là khuyến nghị. Nếu không báo cáo, tổ chức không cần nêu lý do bỏ qua.\n\nNẾU NGÀNH CHƯA CÓ TIÊU CHUẨN?\n\nTổ chức vẫn xác định chủ đề trọng yếu theo GRI 3. Tổ chức nên giải thích đã xem xét những tác động thường gặp của ngành ra sao. GRI 3 gợi ý một số nguồn tham khảo, như hướng dẫn thẩm định theo ngành của OECD.\n\nVÍ DỤ MINH HỌA (doanh nghiệp giả định)\n\nCông ty nuôi tôm O dùng GRI 13. Công ty xem xét từng chủ đề và thấy một chủ đề về chăn nuôi trên cạn không liên quan đến mình. Công ty liệt kê chủ đề này trong bảng chỉ mục và ghi: \"Không trọng yếu vì công ty chỉ nuôi tôm, không có hoạt động chăn nuôi trên cạn.\" Tên chủ đề ở đây được đặt để minh họa, không lấy từ danh sách chính thức của GRI 13.",
+  "official_sources": [
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "Trang Sector Program trên globalreporting.org, kiểm tra tháng 12/2026",
+      "reference_note": "Nêu tình trạng các Tiêu chuẩn Ngành GRI 11 đến GRI 14, thời điểm hiệu lực và các tiêu chuẩn đang được xây dựng hoặc đã được phê duyệt."
+    },
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 1: Foundation 2021, Yêu cầu 3-b và 5-b; GRI 3: Material Topics 2021, Box 5",
+      "reference_note": "Quy định cách xem xét từng chủ đề trong Tiêu chuẩn Ngành, cách giải thích chủ đề không trọng yếu và cách chọn công bố để báo cáo."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "GRI 13 dành cho ngành nào?",
+      "back": "Nông nghiệp, nuôi trồng thủy sản và đánh bắt cá."
+    },
+    {
+      "front": "4 Tiêu chuẩn Ngành đã có hiệu lực tính đến tháng 12/2026",
+      "back": "GRI 11 Dầu khí, GRI 12 Than, GRI 13 Nông nghiệp, nuôi trồng thủy sản và đánh bắt cá, GRI 14 Khai khoáng."
+    },
+    {
+      "front": "Chủ đề trong Tiêu chuẩn Ngành không trọng yếu với tổ chức thì làm gì?",
+      "back": "Liệt kê trong bảng chỉ mục nội dung GRI và giải thích vì sao không trọng yếu."
+    },
+    {
+      "front": "Công bố ngành bổ sung có bắt buộc không?",
+      "back": "Không, đây là khuyến nghị. Tổ chức không cần nêu lý do bỏ qua nếu không báo cáo."
+    },
+    {
+      "front": "Ngành chưa có Tiêu chuẩn Ngành thì xác định chủ đề trọng yếu thế nào?",
+      "back": "Vẫn theo GRI 3, và nên giải thích cách xem xét các tác động thường gặp của ngành, sản phẩm và khu vực địa lý."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Một công ty trồng và xuất khẩu trái cây muốn báo cáo tuân thủ GRI cho kỳ hiện tại. Tiêu chuẩn Ngành nào phù hợp nhất để xem xét?",
+      "options": [
+        "GRI 13",
+        "GRI 11",
+        "GRI 12",
+        "GRI 14"
+      ],
+      "correct_answer": "GRI 13",
+      "explanation": "GRI 13 dành cho ngành nông nghiệp, nuôi trồng thủy sản và đánh bắt cá. GRI 11 là dầu khí, GRI 12 là than, GRI 14 là khai khoáng."
+    },
+    {
+      "question": "Một công ty may mặc cho rằng không thể báo cáo tuân thủ GRI vì ngành dệt may chưa có Tiêu chuẩn Ngành. Nhận định nào đúng?",
+      "options": [
+        "Đúng, phải chờ tiêu chuẩn ra mắt",
+        "Đúng, chỉ được báo cáo tham chiếu",
+        "Sai, yêu cầu về Tiêu chuẩn Ngành chỉ áp dụng khi đã có tiêu chuẩn phù hợp",
+        "Sai, công ty có thể dùng tạm GRI 14"
+      ],
+      "correct_answer": "Sai, yêu cầu về Tiêu chuẩn Ngành chỉ áp dụng khi đã có tiêu chuẩn phù hợp",
+      "explanation": "GRI 1 nêu rõ tổ chức chỉ phải đáp ứng Yêu cầu 3-b và 5-b khi có Tiêu chuẩn Ngành áp dụng cho ngành của mình. Các yêu cầu còn lại vẫn áp dụng."
+    },
+    {
+      "question": "Công ty dầu khí chỉ hoạt động ở vùng không có dân cư, không có kế hoạch mở rộng, và xác định chủ đề quyền về đất đai trong GRI 11 không trọng yếu. Cách xử lý nào đúng?",
+      "options": [
+        "Không cần nhắc đến chủ đề này",
+        "Liệt kê chủ đề trong bảng chỉ mục kèm giải thích ngắn gọn",
+        "Vẫn phải coi là trọng yếu vì có trong GRI 11",
+        "Xin GRI phê duyệt trước khi loại"
+      ],
+      "correct_answer": "Liệt kê chủ đề trong bảng chỉ mục kèm giải thích ngắn gọn",
+      "explanation": "Đây là tình huống được GRI 3, Box 5 dùng làm ví dụ. Một giải thích ngắn gọn trong bảng chỉ mục là đủ để đáp ứng Yêu cầu 3-b-ii của GRI 1."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "topic_title": "Tuân thủ hay tham chiếu GRI?",
+  "pillar": "Frameworks",
+  "difficulty": "Cơ bản",
+  "estimated_time_minutes": 8,
+  "key_takeaways": [
+    "Báo cáo tuân thủ GRI (in accordance) phải đáp ứng đủ 9 yêu cầu trong GRI 1.",
+    "Báo cáo tham chiếu GRI (with reference) cần đáp ứng 3 yêu cầu: bảng chỉ mục nội dung, tuyên bố sử dụng và thông báo cho GRI.",
+    "Thiếu dữ liệu không tự động làm mất quyền tuyên bố tuân thủ, nếu công bố đó được phép bỏ qua và tổ chức nêu đúng lý do kèm giải thích."
+  ],
+  "detailed_content": "Khi đọc báo cáo bền vững, hãy tìm tuyên bố sử dụng GRI. Tuyên bố này cho biết doanh nghiệp chọn cách nào trong hai cách dưới đây.\n\nCÁCH 1: TUÂN THỦ GRI (IN ACCORDANCE WITH)\n\nCách này cho bức tranh toàn diện về các tác động đáng kể nhất và cách tổ chức quản lý chúng. Tổ chức phải đáp ứng đủ 9 yêu cầu:\n1. Áp dụng các nguyên tắc báo cáo.\n2. Báo cáo các công bố trong GRI 2.\n3. Xác định chủ đề trọng yếu.\n4. Báo cáo các công bố trong GRI 3.\n5. Báo cáo các công bố từ Tiêu chuẩn Chủ đề cho từng chủ đề trọng yếu.\n6. Nêu lý do bỏ qua với những công bố hoặc yêu cầu không thể đáp ứng.\n7. Công bố bảng chỉ mục nội dung GRI (GRI content index).\n8. Đưa ra tuyên bố sử dụng.\n9. Thông báo cho GRI.\n\nCÁCH 2: THAM CHIẾU GRI (WITH REFERENCE TO)\n\nCách này phù hợp khi tổ chức chưa đáp ứng đủ 9 yêu cầu, hoặc chỉ dùng một số tiêu chuẩn cho mục đích cụ thể, như đáp ứng một quy định về khí hậu. Có 3 yêu cầu bắt buộc: công bố bảng chỉ mục nội dung, đưa ra tuyên bố sử dụng và thông báo cho GRI. Tổ chức cũng nên áp dụng các nguyên tắc báo cáo và giải thích cách quản lý tác động. GRI khuyến khích chuyển dần sang báo cáo tuân thủ.\n\nKHI THIẾU DỮ LIỆU THÌ SAO?\n\nGRI chỉ chấp nhận 4 lý do bỏ qua, mỗi lý do phải kèm giải thích:\n- Không áp dụng.\n- Pháp luật cấm.\n- Ràng buộc bảo mật.\n- Thông tin không có sẵn hoặc chưa đầy đủ. Với lý do này, tổ chức phải nêu các bước đang làm và thời gian dự kiến để có thông tin.\n\nBảy công bố không được phép bỏ qua là 2-1 đến 2-5, 3-1 và 3-2. Chúng gồm thông tin cơ bản về tổ chức và báo cáo, quy trình xác định chủ đề trọng yếu và danh sách chủ đề trọng yếu.\n\nVÍ DỤ MINH HỌA (doanh nghiệp giả định)\n\nCông ty bao bì D mới đo được điện và nước, chưa xác định chủ đề trọng yếu. Năm đầu, công ty báo cáo tham chiếu GRI cho hai nội dung này. Năm sau, công ty xác định chủ đề trọng yếu, bổ sung GRI 2, GRI 3 và đáp ứng các yêu cầu còn lại. Khi đủ cả 9 yêu cầu, công ty mới chuyển sang tuyên bố tuân thủ.\n\nMẸO ĐỌC BÁO CÁO\n\nMở bảng chỉ mục nội dung GRI trước. Bảng này cho biết doanh nghiệp đã công bố gì và thông tin nằm ở đâu. Nếu là báo cáo tuân thủ, bảng còn cho biết doanh nghiệp đã bỏ qua gì và vì sao.",
+  "official_sources": [
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 1: Foundation 2021, mục 3 (Reporting in accordance with the GRI Standards)",
+      "reference_note": "Quy định 9 yêu cầu để báo cáo tuân thủ và 3 yêu cầu để báo cáo tham chiếu. Nếu không đáp ứng đủ 9 yêu cầu, tổ chức không được tuyên bố tuân thủ."
+    },
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 1: Foundation 2021, Yêu cầu 6 và Bảng 1",
+      "reference_note": "Liệt kê 4 lý do bỏ qua được chấp nhận, nội dung giải thích bắt buộc và các công bố không được phép bỏ qua: 2-1 đến 2-5, 3-1 và 3-2."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Báo cáo tuân thủ GRI (in accordance) cần đáp ứng bao nhiêu yêu cầu?",
+      "back": "Đủ 9 yêu cầu trong mục 3 của GRI 1: Foundation 2021."
+    },
+    {
+      "front": "3 yêu cầu bắt buộc khi báo cáo tham chiếu GRI (with reference)",
+      "back": "Công bố bảng chỉ mục nội dung GRI, đưa ra tuyên bố sử dụng và thông báo cho GRI."
+    },
+    {
+      "front": "Bảng chỉ mục nội dung GRI (GRI content index)",
+      "back": "Bảng tổng quan về thông tin đã báo cáo, cho biết tiêu chuẩn và công bố nào được dùng và thông tin nằm ở đâu."
+    },
+    {
+      "front": "4 lý do bỏ qua được GRI chấp nhận",
+      "back": "Không áp dụng; pháp luật cấm; ràng buộc bảo mật; thông tin không có sẵn hoặc chưa đầy đủ."
+    },
+    {
+      "front": "Những công bố nào không được phép bỏ qua?",
+      "back": "2-1, 2-2, 2-3, 2-4, 2-5, 3-1 và 3-2."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Một công ty chỉ dùng vài công bố GRI về năng lượng, chưa xác định chủ đề trọng yếu, nhưng có bảng chỉ mục nội dung và đã thông báo cho GRI. Công ty nên tuyên bố thế nào?",
+      "options": [
+        "Báo cáo tuân thủ GRI (in accordance)",
+        "Báo cáo được GRI chứng nhận",
+        "Báo cáo tham chiếu GRI (with reference)",
+        "Không được nhắc đến GRI trong báo cáo"
+      ],
+      "correct_answer": "Báo cáo tham chiếu GRI (with reference)",
+      "explanation": "Công ty chưa đáp ứng yêu cầu về chủ đề trọng yếu nên không thể tuyên bố tuân thủ. Công ty có thể báo cáo tham chiếu khi đủ 3 yêu cầu: bảng chỉ mục, tuyên bố sử dụng và thông báo cho GRI (GRI 1, mục 3)."
+    },
+    {
+      "question": "Công ty báo cáo tuân thủ GRI, có phát thải Phạm vi 3 nhưng chưa thu thập được dữ liệu cho công bố 305-3. Cách xử lý nào phù hợp?",
+      "options": [
+        "Ghi phát thải Phạm vi 3 bằng 0",
+        "Nêu lý do \"thông tin không có sẵn hoặc chưa đầy đủ\", giải thích, kèm các bước và thời gian dự kiến để có dữ liệu",
+        "Nêu lý do \"không áp dụng\"",
+        "Bỏ trống, không cần giải thích"
+      ],
+      "correct_answer": "Nêu lý do \"thông tin không có sẵn hoặc chưa đầy đủ\", giải thích, kèm các bước và thời gian dự kiến để có dữ liệu",
+      "explanation": "GRI 1, Yêu cầu 6 dùng chính trường hợp này làm ví dụ cho thông tin không có sẵn. \"Không áp dụng\" là sai vì công ty có phát thải Phạm vi 3. Ghi bằng 0 là báo cáo sai sự thật."
+    },
+    {
+      "question": "Một tập đoàn muốn tuyên bố tuân thủ GRI nhưng không muốn công bố danh sách chủ đề trọng yếu (3-2) vì lý do bảo mật. Điều này có được phép không?",
+      "options": [
+        "Được, vì bảo mật là một trong 4 lý do được chấp nhận",
+        "Được, nếu hội đồng quản trị phê duyệt",
+        "Được, nếu tập đoàn công bố danh sách vào năm sau",
+        "Không, vì công bố 3-2 thuộc nhóm không được phép bỏ qua"
+      ],
+      "correct_answer": "Không, vì công bố 3-2 thuộc nhóm không được phép bỏ qua",
+      "explanation": "Ràng buộc bảo mật là lý do hợp lệ với nhiều công bố, nhưng không áp dụng cho 2-1 đến 2-5, 3-1 và 3-2 (GRI 1, Yêu cầu 6)."
+    }
+  ]
+}

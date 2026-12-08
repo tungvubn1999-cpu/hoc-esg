@@ -1,0 +1,81 @@
+{
+  "topic_title": "Công bố 3-1, 3-2, 3-3: kể trọn câu chuyện",
+  "pillar": "Frameworks",
+  "difficulty": "Trung cấp",
+  "estimated_time_minutes": 8,
+  "key_takeaways": [
+    "3-1 nói về quy trình xác định chủ đề trọng yếu, 3-2 là danh sách chủ đề, 3-3 là cách quản lý từng chủ đề.",
+    "3-3 phải được báo cáo cho mỗi chủ đề trọng yếu, kể cả khi chủ đề đó không có Tiêu chuẩn Chủ đề tương ứng.",
+    "Trong GRI 3, chỉ 3-3 được phép dùng lý do bỏ qua."
+  ],
+  "detailed_content": "Sau khi xác định xong chủ đề trọng yếu, tổ chức cần trình bày kết quả. GRI 3 có đúng ba công bố cho việc này.\n\n3-1: CHÚNG TÔI CHỌN THẾ NÀO?\n\nMô tả quy trình xác định chủ đề trọng yếu, gồm cách nhận diện tác động và cách ưu tiên theo mức độ đáng kể. Nêu các bên liên quan và chuyên gia đã đóng góp ý kiến.\n\n3-2: CHÚNG TÔI CHỌN GÌ?\n\nLiệt kê chủ đề trọng yếu và nêu thay đổi so với kỳ trước.\n\n3-3: CHÚNG TÔI QUẢN LÝ RA SAO?\n\nVới từng chủ đề trọng yếu, cần trả lời 6 ý:\na. Các tác động tiêu cực và tích cực, thực tế và tiềm ẩn là gì?\nb. Tổ chức liên quan đến tác động tiêu cực qua hoạt động của mình hay qua quan hệ kinh doanh?\nc. Chính sách hoặc cam kết là gì?\nd. Đã hành động gì để phòng ngừa, giảm thiểu, khắc phục và quản lý tác động tích cực?\ne. Theo dõi hiệu quả thế nào: quy trình, mục tiêu, chỉ số, tiến độ, bài học?\nf. Việc gắn kết với bên liên quan đã ảnh hưởng ra sao đến hành động và đánh giá hiệu quả?\n\n3-3 ĐI CÙNG TIÊU CHUẨN CHỦ ĐỀ\n\n3-3 cho biết cách quản lý. Tiêu chuẩn Chủ đề bổ sung các công bố riêng, thường có số liệu. Nếu không có Tiêu chuẩn Chủ đề phù hợp, tổ chức vẫn phải báo cáo 3-3, và nên dùng thêm chỉ số từ nguồn khác hoặc tự xây dựng.\n\nVÍ DỤ MINH HỌA (doanh nghiệp giả định)\n\nCông ty xây dựng N báo cáo 3-3 cho chủ đề an toàn lao động:\n- Tác động: nguy cơ ngã cao; năm qua có 4 vụ bị thương.\n- Liên quan: qua hoạt động tại công trường của công ty và qua nhà thầu phụ.\n- Cam kết: chính sách an toàn áp dụng cho cả nhà thầu.\n- Hành động: lắp lan can, huấn luyện, hỗ trợ điều trị cho người bị thương.\n- Theo dõi: mục tiêu không có tai nạn nghiêm trọng, kiểm tra hằng tuần, công bố tiến độ và bài học từ 4 vụ việc.\n- Gắn kết: công nhân góp ý qua họp an toàn, dẫn đến thay đổi loại dây đai.\n\nSau đó, công ty bổ sung số liệu theo GRI 403.\n\nNẾU CHƯA QUẢN LÝ?\n\nTổ chức có thể đáp ứng 3-3 bằng cách giải thích lý do chưa quản lý chủ đề hoặc nêu kế hoạch. Nói thật rằng chưa có vẫn tốt hơn viết chung chung.",
+  "official_sources": [
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 3: Material Topics 2021, mục 2 (công bố 3-1, 3-2, 3-3)",
+      "reference_note": "Quy định nội dung phải công bố về quy trình, danh sách và cách quản lý chủ đề trọng yếu. Chỉ 3-3 được phép dùng lý do bỏ qua."
+    },
+    {
+      "organization": "GRI (Global Reporting Initiative)",
+      "document_name": "GRI 1: Foundation 2021, Yêu cầu 4 và Yêu cầu 5",
+      "reference_note": "Yêu cầu báo cáo các công bố của GRI 3 và các công bố liên quan từ Tiêu chuẩn Chủ đề. Hướng dẫn cách xử lý khi chủ đề không có Tiêu chuẩn Chủ đề."
+    }
+  ],
+  "flashcards": [
+    {
+      "front": "Công bố 3-1",
+      "back": "Quy trình xác định chủ đề trọng yếu, kèm các bên liên quan và chuyên gia đã đóng góp ý kiến."
+    },
+    {
+      "front": "Công bố 3-2",
+      "back": "Danh sách chủ đề trọng yếu và các thay đổi so với kỳ báo cáo trước."
+    },
+    {
+      "front": "Công bố 3-3",
+      "back": "Cách quản lý từng chủ đề trọng yếu: tác động, mức độ liên quan, cam kết, hành động, theo dõi hiệu quả và gắn kết với bên liên quan."
+    },
+    {
+      "front": "Công bố nào trong GRI 3 được phép dùng lý do bỏ qua?",
+      "back": "Chỉ công bố 3-3."
+    },
+    {
+      "front": "Chủ đề trọng yếu không có Tiêu chuẩn Chủ đề thì báo cáo thế nào?",
+      "back": "Bắt buộc báo cáo 3-3. Nên bổ sung công bố từ Tiêu chuẩn Ngành, nguồn khác hoặc tự xây dựng."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Một nền tảng mạng xã hội xác định \"tự do ngôn luận\" là chủ đề trọng yếu. GRI 1 nêu chủ đề này chưa có Tiêu chuẩn Chủ đề. Công ty phải làm gì?",
+      "options": [
+        "Loại chủ đề khỏi danh sách",
+        "Báo cáo 3-3 cho chủ đề này và nên bổ sung công bố từ nguồn khác hoặc tự xây dựng",
+        "Chờ GRI ban hành tiêu chuẩn mới",
+        "Chỉ nêu tên chủ đề trong 3-2"
+      ],
+      "correct_answer": "Báo cáo 3-3 cho chủ đề này và nên bổ sung công bố từ nguồn khác hoặc tự xây dựng",
+      "explanation": "GRI 1, hướng dẫn cho Yêu cầu 5-a dùng chính ví dụ tự do ngôn luận. Việc chưa có Tiêu chuẩn Chủ đề không làm mất nghĩa vụ báo cáo 3-3."
+    },
+    {
+      "question": "Công ty có 6 chủ đề trọng yếu nhưng chỉ viết một đoạn 3-3 cho chủ đề khí hậu. Đánh giá nào đúng khi công ty báo cáo tuân thủ GRI?",
+      "options": [
+        "Đủ, vì khí hậu là chủ đề quan trọng nhất",
+        "Đủ, nếu 5 chủ đề còn lại có số liệu",
+        "Chưa đủ, vì 3-3 áp dụng cho mỗi chủ đề trọng yếu",
+        "Chưa đủ, vì cần ít nhất 10 chủ đề"
+      ],
+      "correct_answer": "Chưa đủ, vì 3-3 áp dụng cho mỗi chủ đề trọng yếu",
+      "explanation": "GRI 3 yêu cầu 3-3 cho từng chủ đề trọng yếu. Nếu cách quản lý giống nhau, công ty có thể viết một lần và nêu rõ các chủ đề được bao phủ."
+    },
+    {
+      "question": "Câu nào trả lời tốt nhất cho phần theo dõi hiệu quả (3-3-e) của chủ đề nước?",
+      "options": [
+        "Chúng tôi luôn quan tâm đến nguồn nước",
+        "Nước là tài nguyên quý giá của nhân loại",
+        "Công ty có chính sách về nước từ năm 2020",
+        "Mục tiêu giảm 20% lượng nước khai thác vào 2028; năm nay đạt 8%, đo hằng tháng, và đã sửa quy trình rửa sau khi phát hiện rò rỉ"
+      ],
+      "correct_answer": "Mục tiêu giảm 20% lượng nước khai thác vào 2028; năm nay đạt 8%, đo hằng tháng, và đã sửa quy trình rửa sau khi phát hiện rò rỉ",
+      "explanation": "3-3-e yêu cầu quy trình theo dõi, mục tiêu và chỉ số, tiến độ, cùng bài học đã được đưa vào quy trình. Câu về chính sách thuộc 3-3-c."
+    }
+  ]
+}

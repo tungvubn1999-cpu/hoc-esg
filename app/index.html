@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Học ESG mỗi ngày</title>
+<meta name="claude:search" content="Ứng dụng học ESG bằng tiếng Việt, 30 phút mỗi ngày, từ tiêu chuẩn GRI tới quy định Việt Nam. Người học đọc bài ngắn, lật flashcard, làm quiz và ôn thẻ đến hạn. Tiến độ hiện thành ruộng bậc thang, mỗi bài xong là một hàng lúa. ESG course, sustainability reporting, spaced repetition, flashcards, quiz app.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE everyday: a calm daily study tool
+   IDEA ruộng bậc thang: 4 weeks are 4 terraces, 20 days are 20 paddies, each finished lesson grows a row of rice
+   PICTURE the terraces themselves, clickable, ripening to gold as days are completed
+   COLOUR dawn sky, paddy water, young rice, ripe gold, earth; white reading ground
+   TYPE Be Vietnam Pro throughout, 700 against 400
+   LAYOUT today's lesson and actions in the sky, terraces full bleed beneath, then the 20-day list; phone stacks the same */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e1a15);--ink:light-dark(#14281d,#e8f0e6);--mute:light-dark(#4c6053,#a9baac);
+--line:light-dark(#d5dfd3,#2c3d33);--soft:light-dark(#f1f6e9,#17271f);
+--sky:light-dark(#ffe39a,#15303a);--hill:light-dark(#a9c58a,#1f443f);--hill2:light-dark(#86ad6c,#27534a);--sun:light-dark(#f4713d,#f3e3b0);
+--water:light-dark(#a9dbe3,#2f6876);--soil:light-dark(#e2c497,#4b3d2c);--bank:light-dark(#7b4c2c,#23190f);--dike:light-dark(#a87444,#37291b);
+--rice:light-dark(#2f7d27,#8fd06a);--ripe:light-dark(#f5bd2f,#a87a16);--ripe2:light-dark(#8a5a06,#ffe08a);
+--go:light-dark(#1b5a2b,#a5dc7c);--goink:light-dark(#ffffff,#10230f);
+--ok:light-dark(#1b6b2d,#93d873);--okbg:light-dark(#e2f3d8,#1b3a22);--no:light-dark(#ad2f17,#ff9d85);--nobg:light-dark(#fde7e0,#42221b)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1180px;margin-inline:auto;padding-inline:max(4vw,16px)}
+.read{max-width:760px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(30px,4.6vw,46px);line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+h1:focus{outline:0}
+h2{font-size:24px;line-height:1.25;letter-spacing:-.01em}
+h3{font-size:18px;line-height:1.4}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.top{background:var(--sky)}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;padding-block:12px}
+nav b{margin-inline-end:auto;font-size:18px}
+nav a{display:inline-flex;align-items:center;min-height:44px;padding-inline:14px;border-radius:22px;text-decoration:none;font-weight:500}
+nav a[aria-current]{background:var(--ink);color:var(--bg)}
+nav a:not([aria-current]):hover{background:color-mix(in srgb,var(--ink) 10%,transparent)}
+.today{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:end;padding-block:16px 8px}
+.today p{margin-top:10px;max-width:56ch}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border:2px solid var(--go);border-radius:26px;background:var(--go);color:var(--goink);font-weight:600;text-decoration:none;line-height:1.3}
+.btn:hover{filter:brightness(1.12)}
+.btn:active{transform:translateY(1px)}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.alt:hover{background:color-mix(in srgb,var(--ink) 9%,transparent)}
+.nums{display:flex;gap:28px;margin:0}
+.nums div{display:flex;flex-direction:column-reverse}
+.nums dt{font-size:14px;white-space:nowrap}
+.nums dd{margin:0;font-size:32px;font-weight:700;line-height:1.15;white-space:nowrap}
+.fig{position:relative;height:clamp(390px,50vh,480px);overflow:hidden}
+.fig svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.fig a{cursor:pointer}
+.fig a:hover .f,.fig a:focus-visible .f{filter:brightness(1.08)}
+.fig a:focus-visible{outline:0}
+.fig a:focus-visible .f{stroke:var(--sun);stroke-width:4}
+.fig text{font:700 16px "Be Vietnam Pro",system-ui,sans-serif;fill:var(--ink)}
+.new{animation:grow .9s ease-out}
+@keyframes grow{from{opacity:0;transform:translateY(8px)}}
+.key{padding-block:14px;color:var(--mute);font-size:15px}
+.week{padding-block:30px 6px}
+.day{display:grid;grid-template-columns:4.6em minmax(0,1fr);gap:4px 20px;padding-block:18px;border-top:1px solid var(--line)}
+.week h2{margin-bottom:14px}
+.day>b{font-size:17px;white-space:nowrap}
+.les{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 16px;margin:10px 0 0;padding:0;list-style:none}
+.les a{display:grid;grid-template-columns:24px minmax(0,1fr);gap:10px;padding:10px 12px;min-height:100%;border-radius:12px;background:var(--soft);text-decoration:none;line-height:1.4}
+.les a:hover{background:color-mix(in srgb,var(--water) 35%,var(--bg))}
+.les small{display:block;margin-top:3px;font-size:14px;color:var(--mute)}
+.les svg{width:24px;height:24px}
+.soon{color:var(--mute);margin-top:4px}
+.lh{padding-block:8px 26px}
+.lh p{margin-top:10px}
+.steps{display:flex;gap:6px;margin:0;padding:16px 0 0;list-style:none}
+.steps li{flex:1}
+.steps button{width:100%;min-height:46px;padding:6px;border:0;border-bottom:4px solid var(--line);background:none;font-weight:500;color:var(--mute)}
+.steps button[aria-current]{border-color:var(--go);color:var(--ink);font-weight:700}
+.steps button:hover{color:var(--ink)}
+main.read{padding-block:0 56px}
+.take{margin:26px 0;padding:20px 22px;border-radius:16px;background:var(--soft)}
+.take ul{margin:8px 0 0;padding-inline-start:20px}
+.take li+li{margin-top:8px}
+.txt{font-size:17px;line-height:1.7}
+.txt h3{margin:30px 0 8px;font-size:20px}
+.txt p{margin-block:12px}
+.it{display:grid;grid-template-columns:1.5em minmax(0,1fr);margin-block:7px}
+.eg{margin-block:28px;padding:4px 22px 12px;border-radius:16px;background:color-mix(in srgb,var(--water) 32%,var(--bg))}
+.eg h3{margin-top:16px}
+.src{margin-top:34px;border-top:1px solid var(--line);padding-top:20px;font-size:15px}
+.src dt{font-weight:600;margin-top:12px}
+.src dd{margin:2px 0 0;color:var(--mute)}
+.end{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.cnt{margin-top:24px;color:var(--mute);font-size:15px}
+.card{display:grid;align-content:center;gap:18px;min-height:290px;margin-top:10px;padding:clamp(22px,5vw,44px);border-radius:20px;background:var(--water)}
+.card.back{background:var(--ripe)}
+.card .q{font-size:clamp(20px,3.4vw,27px);font-weight:700;line-height:1.35;text-wrap:balance}
+.card.back .q{font-size:17px;font-weight:500}
+.card .a{font-size:clamp(18px,2.8vw,22px);font-weight:600;line-height:1.5}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.one{margin-top:14px}
+.one .btn{width:100%}
+.qq{margin:8px 0 18px;font-size:20px;font-weight:600;line-height:1.5}
+.opt{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;width:100%;margin-top:10px;padding:13px 16px;border:2px solid var(--line);border-radius:14px;background:var(--bg);text-align:start}
+.opt:not(:disabled):hover{border-color:var(--go)}
+.opt:disabled{cursor:default;color:inherit}
+.opt b{color:var(--mute)}
+.opt.ok{border-color:var(--ok);background:var(--okbg)}
+.opt.no{border-color:var(--no);background:var(--nobg)}
+.why{margin-top:18px;padding:16px 20px;border-radius:14px;background:var(--soft)}
+.why strong{display:block}
+.why.ok strong{color:var(--ok)}
+.why.no strong{color:var(--no)}
+.fin{padding-block:34px 6px}
+.fin .big{font-size:60px;font-weight:700;line-height:1.1}
+footer{margin-top:40px;padding-block:24px 40px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer p+p{margin-top:8px}
+.lnk{min-height:44px;padding:0;border:0;background:none;text-decoration:underline;font-size:14px}
+@media(max-width:760px){.today{grid-template-columns:minmax(0,1fr)}.les{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.day{grid-template-columns:minmax(0,1fr)}nav a{padding-inline:11px}nav b{font-size:17px}.nums dd{font-size:26px}.fig text{font-size:15px}.acts .btn{flex:1 1 auto}.fig{height:390px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div id="app"><div class="top"><div class="wrap"><nav><b>Học ESG</b></nav><div class="today"><h1>Đang mở bài học</h1></div></div></div></div>
+<footer class="wrap">
+<p>Nội dung do AI biên soạn từ tài liệu của GRI và chưa được chuyên gia duyệt. Hãy đối chiếu văn bản gốc trước khi dùng cho công việc. Doanh nghiệp trong các ví dụ là giả định.</p>
+<p id="sync" role="status">Tiến độ đang lưu trong trình duyệt này.</p>
+<button class="lnk" id="reset" type="button">Xóa toàn bộ tiến độ</button>
+</footer>
+<script>
+{
+const PLAN=[
+["Nền tảng GRI",["Nhập môn GRI"],["GRI 1: chất lượng báo cáo"],["GRI 2: công bố chung"],["GRI 3: chủ đề trọng yếu"],["Tiêu chuẩn ngành và thực hành"]],
+["Các chủ đề GRI",["Khí hậu","Phạm vi 1, 2, 3; GRI 305; GRI 102"],["Năng lượng, nước, chất thải","GRI 302 và 103; GRI 303; GRI 306"],["Lao động","Việc làm; an toàn và sức khỏe; đào tạo, đa dạng"],["Quyền con người và chuỗi cung ứng","Thẩm định OECD; lao động trẻ em và cưỡng bức; nhà cung cấp"],["Kinh tế và quản trị","Chống tham nhũng; thuế; ôn tuần 2"]],
+["Cầu nối quốc tế và công bố thông tin tại Việt Nam",["ISSB","IFRS S1; IFRS S2; SASB và TCFD hiện nay"],["So sánh các khung","Các loại trọng yếu; GRI và ISSB; CSRD/ESRS"],["Bức tranh chính sách Việt Nam","Tăng trưởng xanh; Net Zero 2050; bản đồ văn bản"],["Thông tư 96/2020/TT-BTC","Đối tượng; nội dung môi trường, xã hội; đối chiếu GRI"],["Thông tư thay thế Thông tư 96","Nội dung ESG mới; công bố hoặc giải trình; ôn tuần 3"]],
+["Quy định Việt Nam về môi trường, xã hội, quản trị",["Kiểm kê khí nhà kính","Nghị định 06/2022; Quyết định 42/2026; quy trình"],["Thị trường carbon và phân loại xanh","Hạn ngạch, tín chỉ; Quyết định 21/2025; tài chính xanh"],["Luật Bảo vệ môi trường","Giấy phép môi trường; EPR; kinh tế tuần hoàn"],["Lao động và quản trị công ty","Bộ luật Lao động; công ty đại chúng; chống tham nhũng"],["Tổng kết","Bảng đối chiếu; dàn ý báo cáo; kiểm tra cuối khóa"]]];
+const DAYS=PLAN.flatMap((w,k)=>w.slice(1).map((d,i)=>({n:k*5+i+1,w:k,t:d[0],s:d[1]||""})));
+const GAP=[1,2,4,8,16,30],KEY="hoc-esg-v1";
+const app=document.getElementById("app"),syncEl=document.getElementById("sync"),resetBtn=document.getElementById("reset");
+const esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const ymd=(add=0)=>{const d=new Date();d.setDate(d.getDate()+add);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+let L=[],P={},fresh="",keys=null,ro=null;
+try{P=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+const les=id=>L.find(l=>l.id===id);
+const of=d=>L.filter(l=>l.day===d);
+const prog=id=>P[id]||{};
+const next=()=>L.find(l=>!prog(l.id).done);
+const due=()=>{const t=ymd();return L.flatMap(l=>Object.entries(prog(l.id).cards||{}).filter(([i,c])=>c.d<=t&&l.flashcards[i]).map(([i])=>({id:l.id,i:+i})))};
+
+/* Saving: browser first, then the signed-in person's private rows; newest edit of each lesson wins */
+let store=null,chain=Promise.resolve();
+const local=()=>{try{localStorage.setItem(KEY,JSON.stringify(P))}catch(e){}};
+const push=id=>{if(!store)return;chain=chain.then(()=>store.doc(id).set(JSON.parse(JSON.stringify(P[id])))).then(()=>{syncEl.textContent="Tiến độ đã lưu vào tài khoản của bạn, chỉ bạn xem được."},()=>{syncEl.textContent="Chưa lưu được vào tài khoản. Tiến độ vẫn còn trong trình duyệt này."})};
+const save=(id,ch)=>{P[id]={...prog(id),...ch,u:Date.now()};local();push(id)};
+const connect=async()=>{
+  if(!window.claude?.use)return;
+  const [db,user]=await Promise.all([claude.use("db"),claude.use("user")]);
+  if(!db||!user)return;
+  const uid=await user.id();
+  if(!uid)return;
+  const col=db.collection("data/users/"+uid);
+  let sent=false;
+  col.onSnapshot(s=>{
+    const seen={};let ch=false;
+    s.docs.forEach(d=>{const v=d.data();seen[d.id]=v.u||0;if((v.u||0)>(prog(d.id).u||0)){P[d.id]=JSON.parse(JSON.stringify(v));ch=true}});
+    if(ch){local();if(isHome())home()}
+    if(!s.metadata?.fromCache&&!sent){sent=true;store=col;syncEl.textContent="Tiến độ lưu vào tài khoản của bạn, chỉ bạn xem được.";Object.keys(P).forEach(id=>{if((P[id].u||0)>(seen[id]||0))push(id)})}
+  },()=>{store=null;syncEl.textContent="Chưa kết nối được tài khoản. Tiến độ đang lưu trong trình duyệt này."});
+};
+
+const nav=cur=>`<nav aria-label="Chính"><b>Học ESG</b><a href="#lo-trinh"${cur==="home"?' aria-current="page"':""}>Lộ trình</a><a href="#on-the"${cur==="rev"?' aria-current="page"':""}>Ôn thẻ${due().length?` (${due().length})`:""}</a></nav>`;
+const tick=(on)=>`<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="${on?"var(--go)":"none"}" stroke="${on?"var(--go)":"var(--mute)"}" stroke-width="2"/>${on?'<path d="M7 12.5l3.4 3.4L17 9" fill="none" stroke="var(--goink)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>':""}</svg>`;
+const isHome=()=>{const h=location.hash.slice(1);return !/^(bai-|on-the)/.test(h)};
+
+function home(){
+  const n=next(),c=due().length,done=L.filter(l=>prog(l.id).done).length,today=ymd(),td=L.filter(l=>prog(l.id).on===today).length;
+  const last=Math.max(...L.map(l=>l.day));
+  app.innerHTML=`<div class="top"><div class="wrap">${nav("home")}<div class="today"><div>
+  <h1 tabindex="-1">${n?`${esc(DAYS[n.day-1].t)}`:`Bạn đã học xong ${last} ngày đầu`}</h1>
+  <p>${n?`Ngày ${n.day}, bài ${n.n}: ${esc(n.topic_title)}${/[?.!]$/.test(n.topic_title)?"":"."} `:"Các ngày tiếp theo chưa có bài. Hãy ôn thẻ để nhớ lâu. "}${td?`Hôm nay bạn đã xong ${td} bài.`:n?"Mỗi ngày 3 bài, rồi ôn thẻ 6 phút.":""}</p>
+  <div class="acts">${n?`<a class="btn" href="#${n.id}">Học bài ${n.n}</a>`:""}${c?`<a class="btn ${n?"alt":""}" href="#on-the">Ôn ${c} thẻ đến hạn</a>`:""}</div></div>
+  <dl class="nums"><div><dt>bài đã xong</dt><dd>${done}/${L.length}</dd></div><div><dt>thẻ đến hạn</dt><dd>${c}</dd></div></dl></div></div>
+  <div class="fig"><svg id="field" role="group" aria-label="Ruộng bậc thang tiến độ, mỗi thửa là một ngày học"></svg></div></div>
+  <main class="wrap"><p class="key">Mỗi thửa ruộng là một ngày, tuần 1 ở bậc thấp nhất. Xong một bài, một hàng lúa mọc lên. Xong cả ngày, thửa ruộng chín vàng.</p>
+  ${PLAN.map((w,k)=>`<section class="week"><h2>Tuần ${k+1}: ${esc(w[0])}</h2>${DAYS.filter(d=>d.w===k).map(d=>{const ls=of(d.n);return `<div class="day" id="ngay-${d.n}"><b>Ngày ${d.n}</b><div><h3>${esc(d.t)}</h3>${ls.length?`<ul class="les">${ls.map(l=>{const p=prog(l.id);return `<li><a href="#${l.id}">${tick(p.done)}<span>${esc(l.topic_title)}<small>${p.done?`Đã xong, quiz ${p.best}/${l.quiz.length}`:`${l.estimated_time_minutes} phút, ${esc(l.difficulty.toLowerCase())}`}</small></span></a></li>`}).join("")}</ul>`:`<p class="soon">${esc(d.s)}. Chưa có bài.</p>`}</div></div>`}).join("")}</section>`).join("")}</main>`;
+  const s=document.getElementById("field");
+  ro?.disconnect();ro=new ResizeObserver(()=>field(s));ro.observe(s);
+}
+
+/* Terraces, drawn at real pixel size */
+function field(s){
+  const W=s.clientWidth,H=s.clientHeight;if(!W)return;
+  const top=H*.2,wt=[.82,.94,1.06,1.18],sum=4,ys=[top];wt.forEach((w,i)=>ys.push(ys[i]+(H-top)*w/sum));
+  const A=Math.min(11,W*.02),bank=11;
+  const f=(k,x)=>k>3?H:ys[k]+A*Math.sin(x/W*5+k*1.7);
+  const line=(k,a,b,o=0)=>{const p=[];for(let i=0;i<=14;i++){const x=a+(b-a)*i/14;p.push(x.toFixed(1)+" "+(f(k,x)+o).toFixed(1))}return p};
+  const hill=(y,a,q,c)=>{const p=[];for(let i=0;i<=40;i++){const x=W*i/40;p.push(x.toFixed(1)+" "+(y-a*Math.abs(Math.sin(i/40*q+.5))).toFixed(1))}return `<path d="M0 ${H}L${p.join("L")}L${W} ${H}Z" fill="${c}"/>`};
+  const cur=next()?.day;
+  let o=`<circle cx="${W*.8}" cy="${top*.6}" r="${Math.min(34,top*.42)}" fill="var(--sun)"/>`+hill(top+8,top*.62,7,"var(--hill)")+hill(top+14,top*.34,10,"var(--hill2)");
+  for(let k=0;k<4;k++){
+    o+=`<path d="M${line(k,0,W).join("L")}L${line(k+1,0,W,2).reverse().join("L")}Z" fill="var(--bank)"/>`;
+    for(let i=0;i<5;i++){
+      const d=DAYS[(3-k)*5+i],ls=of(d.n),dn=ls.filter(l=>prog(l.id).done),all=ls.length&&dn.length===ls.length;
+      const j=n=>n===0?0:n===5?W:W*n/5+Math.sin(n*3+k*2)*W*.018,a=j(i),b=j(i+1);
+      const fill=!ls.length?"var(--soil)":all?"var(--ripe)":"var(--water)";
+      const href=ls.length?(ls.find(l=>!prog(l.id).done)||ls[0]).id:"ngay-"+d.n;
+      let g=`<path class="f" d="M${line(k,a,b).join("L")}L${line(k+1,a,b,-bank).reverse().join("L")}Z" fill="${fill}" stroke="var(--dike)" stroke-width="4" stroke-linejoin="round"/>`;
+      const row=(t,u,v)=>{const p=[];for(let q=0;q<=8;q++){const x=a+(b-a)*(u+(v-u)*q/8),y=f(k,x);p.push(x.toFixed(1)+" "+(y+(f(k+1,x)-bank-y)*t).toFixed(1))}return "M"+p.join("L")};
+      if(!ls.length)g+=`<path d="${[.56,.7,.84].map(t=>row(t,.07,.93)).join("")}" fill="none" stroke="var(--dike)" stroke-opacity=".45" stroke-width="2.5" stroke-linecap="round"/>`;
+      else if(!all)g+=`<path d="${row(.2,.08,.3)+row(.32,.66,.92)+(dn.length<3?row(.94,.2,.55):"")}" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="2.5" stroke-linecap="round"/>`;
+      ls.forEach((l,r)=>{if(!prog(l.id).done)return;let t="";const n=Math.max(4,Math.floor((b-a-26)/11));
+        for(let q=0;q<=n;q++){const x=a+13+(b-a-26)*q/n,y0=f(k,x),y=y0+(f(k+1,x)-bank-y0)*(.6+r*.165);t+=`M${x.toFixed(1)} ${y.toFixed(1)}l-3.5 -8M${x.toFixed(1)} ${y.toFixed(1)}v-10M${x.toFixed(1)} ${y.toFixed(1)}l3.5 -8`}
+        g+=`<path${fresh===l.id?' class="new"':""} d="${t}" fill="none" stroke="${all?"var(--ripe2)":"var(--rice)"}" stroke-width="1.8" stroke-linecap="round"/>`});
+      const tx=a+(b-a)/2,ty=f(k,tx)+21;
+      if(d.n===cur)g+=`<circle cx="${tx}" cy="${ty-5}" r="14" fill="var(--ink)"/>`;
+      g+=`<text x="${tx}" y="${ty}" text-anchor="middle"${d.n===cur?' style="fill:var(--bg)"':""}>${d.n}</text>`;
+      o+=`<a href="#${href}" aria-label="Ngày ${d.n}: ${esc(d.t)}, ${ls.length?`xong ${dn.length}/${ls.length} bài`:"chưa có bài"}"><title>Ngày ${d.n}: ${esc(d.t)}</title>${g}</a>`;
+    }
+  }
+  s.innerHTML=o;
+}
+
+/* Lesson text: plain text with capital headings, "- " and "1. " lines */
+const isHead=t=>{const c=t.replace(/\(.*?\)/g,"").trim();return c.length>3&&c.length<90&&c===c.toUpperCase()&&/\p{L}{2}/u.test(c)};
+const soft=t=>{const m=t.match(/^(.*?)(\s*\((?=[^)]*\p{Ll}).*\))?$/u);let h=m[1].toLowerCase().replace(/\b(gri|oecd|esg)\b/g,x=>x.toUpperCase()).replace("việt nam","Việt Nam");h=h.replace(/^([\d\s.:-]*)(\p{L})/u,(x,a,b)=>a+b.toUpperCase()).replace(/(: )(\p{L})/gu,(x,a,b)=>a+b.toUpperCase());return h+(m[2]||"")};
+function body(t){
+  let o="",eg=false;
+  t.split(/\n\n+/).forEach(b=>b.split("\n").forEach(x=>{
+    if(isHead(x)){if(eg){o+="</div>";eg=false}if(/^VÍ DỤ/.test(x)){o+='<div class="eg">';eg=true}o+=`<h3>${esc(soft(x))}</h3>`;return}
+    const m=x.match(/^(-|\d+\.|[a-f]\.)\s+(.*)$/);
+    o+=m?`<div class="it"><span>${m[1]==="-"?"•":esc(m[1])}</span><span>${esc(m[2])}</span></div>`:`<p>${esc(x)}</p>`;
+  }));
+  return o+(eg?"</div>":"");
+}
+
+function lesson(l,step=0){
+  app.innerHTML=`<div class="top"><div class="wrap read">${nav("")}<div class="lh"><p>Ngày ${l.day}, bài ${l.n}</p><h1 tabindex="-1">${esc(l.topic_title)}</h1><p>${esc(l.pillar)}, ${esc(l.difficulty.toLowerCase())}, khoảng ${l.estimated_time_minutes} phút</p></div></div></div>
+  <main class="wrap read"><ol class="steps">${["Đọc bài","Flashcard","Quiz"].map((t,i)=>`<li><button type="button" data-s="${i}"${i===step?' aria-current="step"':""}>${t}</button></li>`).join("")}</ol><div id="pane"></div></main>`;
+  app.querySelectorAll("[data-s]").forEach(b=>b.onclick=()=>go(l,+b.dataset.s));
+  const pane=document.getElementById("pane");
+  if(step===0){
+    pane.innerHTML=`<div class="take"><h3>Ba ý cần nhớ</h3><ul>${l.key_takeaways.map(k=>`<li>${esc(k)}</li>`).join("")}</ul></div><div class="txt">${body(l.detailed_content)}</div>
+    <div class="src"><h3>Nguồn</h3><dl>${l.official_sources.map(s=>`<dt>${esc(s.organization)}: ${esc(s.document_name)}</dt><dd>${esc(s.reference_note)}</dd>`).join("")}</dl></div><div class="end"><button class="btn" type="button" id="nx">Sang flashcard</button></div>`;
+    document.getElementById("nx").onclick=()=>go(l,1);
+  }else if(step===1)cards(pane,l.flashcards.map((c,i)=>({id:l.id,i})),()=>go(l,2),"Sang quiz");
+  else quiz(pane,l);
+}
+const go=(l,s)=>{keys=null;lesson(l,s);scrollTo(0,0);app.querySelector("h1").focus({preventScroll:true})};
+
+function grade(c,ok){
+  const all={...(prog(c.id).cards||{})},o=all[c.i],t=ymd();
+  if(ok&&o&&o.d>t)return;
+  const b=ok?(c.miss?0:o?Math.min(o.b+1,GAP.length-1):0):0;
+  all[c.i]={b,d:ok?ymd(GAP[b]):t};
+  save(c.id,{cards:all});
+}
+function cards(box,list,onDone,label){
+  const q=list.map(c=>({...c})),total=q.length;let good=0;
+  const show=open=>{
+    if(!q.length){box.innerHTML=`<div class="fin"><h2>Đã ôn xong ${total} thẻ</h2><p>Thẻ bạn nhớ sẽ quay lại sau một khoảng nghỉ dài dần.</p></div><div class="end"><button class="btn" type="button" id="cd">${label}</button></div>`;keys=null;const b=document.getElementById("cd");b.onclick=onDone;b.focus({preventScroll:true});return}
+    const c=q[0],f=les(c.id).flashcards[c.i];
+    box.innerHTML=`<p class="cnt">Đã nhớ ${good}/${total} thẻ</p><div class="card${open?" back":""}" aria-live="polite"><p class="q">${esc(f.front)}</p>${open?`<p class="a">${esc(f.back)}</p>`:""}</div>${open?'<div class="two"><button class="btn alt" type="button" id="no">Chưa nhớ</button><button class="btn" type="button" id="ok">Đã nhớ</button></div>':'<div class="one"><button class="btn" type="button" id="op">Xem đáp án</button></div>'}`;
+    if(open){
+      const a=ok=>{grade(c,ok);q.shift();if(ok)good++;else q.push({...c,miss:true});show(false)};
+      document.getElementById("no").onclick=()=>a(false);const k=document.getElementById("ok");k.onclick=()=>a(true);k.focus({preventScroll:true});
+      keys={1:()=>a(false),2:()=>a(true)};
+    }else{const k=document.getElementById("op");k.onclick=()=>show(true);k.focus({preventScroll:true});keys=null}
+  };
+  show(false);
+}
+
+function quiz(box,l){
+  let i=0,score=0;
+  const ask=()=>{
+    const q=l.quiz[i];
+    box.innerHTML=`<p class="cnt">Câu ${i+1}/${l.quiz.length}</p><p class="qq">${esc(q.question)}</p>${q.options.map((o,k)=>`<button class="opt" type="button" data-k="${k}"><b>${"ABCD"[k]}</b><span>${esc(o)}</span></button>`).join("")}<div id="fb" role="status"></div>`;
+    const bs=[...box.querySelectorAll(".opt")];
+    const pick=k=>{
+      keys=null;const ok=q.options[k]===q.correct_answer;if(ok)score++;
+      bs.forEach((b,n)=>{b.disabled=true;if(q.options[n]===q.correct_answer)b.classList.add("ok");else if(n===k)b.classList.add("no")});
+      const end=i===l.quiz.length-1;
+      document.getElementById("fb").innerHTML=`<div class="why ${ok?"ok":"no"}"><strong>${ok?"Đúng":"Chưa đúng"}</strong>${esc(q.explanation)}</div><div class="end"><button class="btn" type="button" id="qn">${end?"Xem kết quả":"Câu tiếp theo"}</button></div>`;
+      const b=document.getElementById("qn");b.onclick=()=>{if(end)finish();else{i++;ask()}};b.focus({preventScroll:true});b.scrollIntoView({block:"nearest"});
+    };
+    bs.forEach((b,k)=>b.onclick=()=>pick(k));
+    keys=Object.fromEntries(bs.map((b,k)=>[k+1,()=>pick(k)]));
+  };
+  const finish=()=>{
+    const p=prog(l.id);if(!p.done)fresh=l.id;
+    save(l.id,{done:true,best:Math.max(p.best||0,score),on:p.on||ymd()});
+    const n=next();
+    box.innerHTML=`<div class="fin"><p class="big">${score}/${l.quiz.length}</p><h2>${score===l.quiz.length?"Đúng hết, bài này đã xong":"Bài này đã xong"}</h2><p>${score===l.quiz.length?"Một hàng lúa đã mọc trên thửa ruộng của bạn.":"Bạn có thể làm lại quiz, kết quả cao nhất sẽ được giữ."}</p></div><div class="end">${n?`<a class="btn" href="#${n.id}">${n.day===l.day?`Học bài ${n.n}`:`Sang ngày ${n.day}`}</a>`:""}<a class="btn alt" href="#lo-trinh">Xem ruộng của bạn</a><button class="btn alt" type="button" id="re">Làm lại quiz</button></div>`;
+    document.getElementById("re").onclick=()=>quiz(box,l);
+  };
+  ask();
+}
+
+function review(){
+  const d=due(),soon=L.flatMap(l=>Object.values(prog(l.id).cards||{}).map(c=>c.d)).sort()[0];
+  app.innerHTML=`<div class="top"><div class="wrap read">${nav("rev")}<div class="lh"><h1 tabindex="-1">${d.length?`${d.length} thẻ cần ôn hôm nay`:"Hôm nay không có thẻ đến hạn"}</h1></div></div></div><main class="wrap read"><div id="pane"></div></main>`;
+  const pane=document.getElementById("pane");
+  if(d.length)cards(pane,d,()=>{location.hash="lo-trinh"},"Về lộ trình");
+  else{const n=next();pane.innerHTML=`<div class="fin"><p>${soon?`Thẻ gần nhất sẽ đến hạn ngày ${soon.split("-").reverse().join("/")}.`:"Thẻ sẽ xuất hiện ở đây sau khi bạn học flashcard trong một bài."}</p></div><div class="end">${n?`<a class="btn" href="#${n.id}">Học bài ${n.n}, ngày ${n.day}</a>`:'<a class="btn" href="#lo-trinh">Về lộ trình</a>'}</div>`}
+}
+
+function route(first){
+  keys=null;ro?.disconnect();
+  const h=location.hash.slice(1),l=les(h);
+  if(l)lesson(l);else if(h==="on-the")review();else home();
+  const d=/^ngay-\d+$/.test(h)&&document.getElementById(h);
+  if(d)d.scrollIntoView();else{scrollTo(0,0);if(first!==true)app.querySelector("h1").focus({preventScroll:true})}
+}
+addEventListener("hashchange",route);
+addEventListener("keydown",e=>{if(e.ctrlKey||e.metaKey||e.altKey||e.repeat||!keys?.[e.key])return;e.preventDefault();keys[e.key]()});
+let arm=0;
+resetBtn.onclick=()=>{
+  if(!arm){resetBtn.textContent="Bấm lần nữa để xóa, không khôi phục được";arm=setTimeout(()=>{arm=0;resetBtn.textContent="Xóa toàn bộ tiến độ"},5000);return}
+  clearTimeout(arm);arm=0;resetBtn.textContent="Xóa toàn bộ tiến độ";
+  Object.keys(P).forEach(id=>{P[id]={u:Date.now()};push(id)});local();fresh="";
+  if(isHome())route();else location.hash="lo-trinh";
+};
+const load=()=>fetch("lessons.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{L=d;route(true);connect().catch(()=>{})}).catch(()=>{
+  app.innerHTML='<div class="top"><div class="wrap"><nav><b>Học ESG</b></nav><div class="today"><div><h1>Chưa tải được bài học</h1><p>Hãy kiểm tra kết nối rồi thử lại.</p><div class="acts"><button class="btn" type="button" id="rt">Thử lại</button></div></div></div></div></div>';
+  document.getElementById("rt").onclick=load;
+});
+load();
+}
+</script>
+</body>
+</html>
