@@ -1,5 +1,7 @@
 # Học ESG mỗi ngày
 
+**Mở ứng dụng:** https://tungvubn1999-cpu.github.io/hoc-esg/
+
 Ứng dụng học ESG bằng tiếng Việt, 30 phút mỗi ngày, từ tiêu chuẩn GRI tới quy định Việt Nam. Mỗi bài gồm phần đọc, flashcard và quiz. Thẻ đã nhớ được ôn lại sau khoảng nghỉ dài dần.
 
 Hiện có 15 bài của Tuần 1 (Ngày 1 đến 5). Ngày 6 đến 20 chưa có bài, xem [lộ trình](lo-trinh.md).
