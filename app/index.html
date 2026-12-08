@@ -5,6 +5,12 @@
 <title>Học ESG mỗi ngày</title>
 <meta name="claude:search" content="Ứng dụng học ESG bằng tiếng Việt, 30 phút mỗi ngày, từ tiêu chuẩn GRI tới quy định Việt Nam. Người học đọc bài ngắn, lật flashcard, làm quiz và ôn thẻ đến hạn. Tiến độ hiện thành ruộng bậc thang, mỗi bài xong là một hàng lúa. ESG course, sustainability reporting, spaced repetition, flashcards, quiz app.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-title" content="Học ESG">
+<meta name="theme-color" content="#ffe39a" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#15303a" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
 <style>
 /* VOICE everyday: a calm daily study tool
@@ -120,6 +126,11 @@ main.read{padding-block:0 56px}
 footer{margin-top:40px;padding-block:24px 40px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 footer p+p{margin-top:8px}
 .lnk{min-height:44px;padding:0;border:0;background:none;text-decoration:underline;font-size:14px}
+dialog{width:min(480px,calc(100vw - 32px));padding:26px;border:0;border-radius:20px;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:#0009}
+dialog ol{margin:14px 0 0;padding-inline-start:22px}
+dialog li+li{margin-top:8px}
+dialog p{margin-top:14px;color:var(--mute);font-size:15px}
 @media(max-width:760px){.today{grid-template-columns:minmax(0,1fr)}.les{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.day{grid-template-columns:minmax(0,1fr)}nav a{padding-inline:11px}nav b{font-size:17px}.nums dd{font-size:26px}.fig text{font-size:15px}.acts .btn{flex:1 1 auto}.fig{height:390px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
@@ -132,6 +143,7 @@ footer p+p{margin-top:8px}
 <p id="sync" role="status">Tiến độ đang lưu trong trình duyệt này.</p>
 <button class="lnk" id="reset" type="button">Xóa toàn bộ tiến độ</button>
 </footer>
+<dialog id="how" aria-labelledby="howt"><h2 id="howt">Cài Học ESG</h2><ol id="hows"></ol><p id="hown"></p><form method="dialog" class="end"><button class="btn">Đã hiểu</button></form></dialog>
 <script>
 {
 const PLAN=[
@@ -173,6 +185,27 @@ const connect=async()=>{
   },()=>{store=null;syncEl.textContent="Chưa kết nối được tài khoản. Tiến độ đang lưu trong trình duyệt này."});
 };
 
+/* Installing: the browser's own prompt where it offers one, written steps elsewhere. Off inside a frame, where installing is impossible. */
+let offer=null;
+const framed=window.top!==window.self;
+const canInstall=()=>!framed&&"serviceWorker" in navigator&&!matchMedia("(display-mode: standalone)").matches&&!navigator.standalone;
+const steps=()=>{
+  const ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1);
+  if(ios)return [["Mở trang này bằng Safari.","Bấm nút Chia sẻ (hình vuông có mũi tên hướng lên).","Chọn Thêm vào MH chính, rồi bấm Thêm."],"Trên iPhone và iPad, ứng dụng đã cài lưu tiến độ riêng với Safari. Hãy cài trước khi bắt đầu học."];
+  if(/Android/.test(ua))return [["Mở trang này bằng Chrome.","Bấm menu ba chấm ở góc trên bên phải.","Chọn Cài đặt ứng dụng hoặc Thêm vào màn hình chính."],"Nếu bạn mở link từ Zalo hoặc Facebook, hãy chọn mở bằng trình duyệt trước."];
+  return [["Mở trang này bằng Chrome hoặc Edge.","Bấm biểu tượng cài đặt ở cuối thanh địa chỉ, hoặc mở menu của trình duyệt và tìm mục cài trang này thành ứng dụng.","Bấm Cài đặt."],"Nếu không thấy mục cài đặt, có thể ứng dụng đã được cài trên máy này."];
+};
+const install=async()=>{
+  if(offer){const o=offer;offer=null;try{await o.prompt();return}catch(e){}}
+  const [s,n]=steps();
+  document.getElementById("hows").innerHTML=s.map(x=>`<li>${x}</li>`).join("");
+  document.getElementById("hown").textContent=n;
+  document.getElementById("how").showModal();
+};
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();offer=e});
+addEventListener("appinstalled",()=>{offer=null;navigator.storage?.persist?.().catch(()=>{});document.getElementById("inst")?.remove()});
+if(!framed&&"serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+
 const nav=cur=>`<nav aria-label="Chính"><b>Học ESG</b><a href="#lo-trinh"${cur==="home"?' aria-current="page"':""}>Lộ trình</a><a href="#on-the"${cur==="rev"?' aria-current="page"':""}>Ôn thẻ${due().length?` (${due().length})`:""}</a></nav>`;
 const tick=(on)=>`<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="${on?"var(--go)":"none"}" stroke="${on?"var(--go)":"var(--mute)"}" stroke-width="2"/>${on?'<path d="M7 12.5l3.4 3.4L17 9" fill="none" stroke="var(--goink)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>':""}</svg>`;
 const isHome=()=>{const h=location.hash.slice(1);return !/^(bai-|on-the)/.test(h)};
@@ -183,11 +216,12 @@ function home(){
   app.innerHTML=`<div class="top"><div class="wrap">${nav("home")}<div class="today"><div>
   <h1 tabindex="-1">${n?`${esc(DAYS[n.day-1].t)}`:`Bạn đã học xong ${last} ngày đầu`}</h1>
   <p>${n?`Ngày ${n.day}, bài ${n.n}: ${esc(n.topic_title)}${/[?.!]$/.test(n.topic_title)?"":"."} `:"Các ngày tiếp theo chưa có bài. Hãy ôn thẻ để nhớ lâu. "}${td?`Hôm nay bạn đã xong ${td} bài.`:n?"Mỗi ngày 3 bài, rồi ôn thẻ 6 phút.":""}</p>
-  <div class="acts">${n?`<a class="btn" href="#${n.id}">Học bài ${n.n}</a>`:""}${c?`<a class="btn ${n?"alt":""}" href="#on-the">Ôn ${c} thẻ đến hạn</a>`:""}</div></div>
+  <div class="acts">${n?`<a class="btn" href="#${n.id}">Học bài ${n.n}</a>`:""}${c?`<a class="btn ${n?"alt":""}" href="#on-the">Ôn ${c} thẻ đến hạn</a>`:""}${canInstall()?'<button class="btn alt" type="button" id="inst">Cài ứng dụng</button>':""}</div></div>
   <dl class="nums"><div><dt>bài đã xong</dt><dd>${done}/${L.length}</dd></div><div><dt>thẻ đến hạn</dt><dd>${c}</dd></div></dl></div></div>
   <div class="fig"><svg id="field" role="group" aria-label="Ruộng bậc thang tiến độ, mỗi thửa là một ngày học"></svg></div></div>
   <main class="wrap"><p class="key">Mỗi thửa ruộng là một ngày, tuần 1 ở bậc thấp nhất. Xong một bài, một hàng lúa mọc lên. Xong cả ngày, thửa ruộng chín vàng.</p>
   ${PLAN.map((w,k)=>`<section class="week"><h2>Tuần ${k+1}: ${esc(w[0])}</h2>${DAYS.filter(d=>d.w===k).map(d=>{const ls=of(d.n);return `<div class="day" id="ngay-${d.n}"><b>Ngày ${d.n}</b><div><h3>${esc(d.t)}</h3>${ls.length?`<ul class="les">${ls.map(l=>{const p=prog(l.id);return `<li><a href="#${l.id}">${tick(p.done)}<span>${esc(l.topic_title)}<small>${p.done?`Đã xong, quiz ${p.best}/${l.quiz.length}`:`${l.estimated_time_minutes} phút, ${esc(l.difficulty.toLowerCase())}`}</small></span></a></li>`}).join("")}</ul>`:`<p class="soon">${esc(d.s)}. Chưa có bài.</p>`}</div></div>`}).join("")}</section>`).join("")}</main>`;
+  const ib=document.getElementById("inst");if(ib)ib.onclick=install;
   const s=document.getElementById("field");
   ro?.disconnect();ro=new ResizeObserver(()=>field(s));ro.observe(s);
 }

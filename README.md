@@ -6,10 +6,15 @@
 
 Hiện có 15 bài của Tuần 1 (Ngày 1 đến 5). Ngày 6 đến 20 chưa có bài, xem [lộ trình](lo-trinh.md).
 
+## Cài lên máy
+
+Mở trang, bấm **Cài ứng dụng** và làm theo hướng dẫn. Sau lần mở đầu tiên, ứng dụng học được cả khi mất mạng.
+
 ## Cấu trúc
 
 - `app/index.html`: toàn bộ ứng dụng, không cần cài thư viện.
 - `app/lessons.json`: dữ liệu bài học mà ứng dụng đọc, được tạo từ các file bên dưới.
+- `app/manifest.webmanifest`, `app/sw.js`, `app/icon-*.png`: phần giúp cài đặt và học ngoại tuyến.
 - `ngay-XX/bai-N.json`: nội dung gốc của từng bài.
 - `build.mjs`: gộp các bài thành `app/lessons.json`.
 
